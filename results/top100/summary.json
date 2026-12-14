@@ -172,6 +172,7 @@
   "repo_side_lookup_of_not_credited_repos": {
     "repos": 59,
     "found_verified_attestation": 54,
+    "found_via_slsaProvenances_field": 26,
     "list_capped_at_1500_versions": 28,
     "missed": [
       "github.com/googleapis/google-cloud-python (versions listed: 1500)",

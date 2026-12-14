@@ -22,9 +22,10 @@ roots. `scale.py` reruns the same check on the **100 most downloaded npm package
 | attested repos with no credit | 47 of 58 (81%, CI 69-93%) | 59 of 74 (80%, CI 73-83%) |
 | roots that are, or depend on, such a version | 16 of 21 | 82 of 200 (41%, CI 34-48%) |
 
-And a probe is cheap: one deps.dev `GetProjectPackageVersions` call per repo (the lookup
-[ossf/scorecard#3038](https://github.com/ossf/scorecard/issues/3038) was waiting for)
-finds the verified attestation for **54 of the 59** uncredited repos. See
+Scorecard already makes the deps.dev call that would fix most of this, for an
+experimental probe that is not scored and reads only npm's field. Reading the PyPI field
+of the same response finds verified provenance for **54 of the 59** uncredited repos,
+against 26 with the npm-only field. See
 [Scaled sample](#scaled-sample-top-100-per-ecosystem). For your own SBOM, see
 [enrich.py](#enrichpy-add-provenance-to-a-syft-sbom).
 
@@ -154,13 +155,25 @@ Results (`results/top100/summary.json`, `results/intervals_pilot.json`):
   its per-platform packages), `babel/babel` (16), `python/typing_extensions` (12),
   `python-attrs/attrs` (6).
 
-**Would a Scorecard probe find this from the repo side?** Scorecard starts from a repo,
-not a package. deps.dev v3 now has `GET /v3/projects/{repo}:packageversions`, which lists
-package versions linked to the repo, each with `attestations[].verified`. For the 59
-uncredited repos, one call per repo returned a verified attestation for **54**. The 5
-misses (`googleapis/google-cloud-python`, `openai/openai-python`, `pandas-dev/pandas`,
-`pydantic/pydantic`, `python-pillow/Pillow`) all hit the endpoint's 1,500-version limit,
-which 28 of the 59 responses reached; the list is filled with Go pseudo-versions first.
+**Would Scorecard find this from the repo side?** Scorecard starts from a repo, not a
+package. It already calls deps.dev `GET /v3/projects/{repo}:packageversions` while
+collecting `Signed-Releases` data, and has an experimental probe,
+`releasesHaveVerifiedProvenance`, that reads it. But that probe is not part of the
+`Signed-Releases` score (it is registered as uncategorized; the check scores only
+`releasesAreSigned`, `releasesAreImmutable` and `releasesHaveProvenance`), and it reads only
+the `slsaProvenances` field, which deps.dev fills for npm. PyPI PEP 740 attestations are in
+the `attestations` field. I made the same call for the 59 uncredited repos (26 npm, 33
+PyPI):
+
+- reading `slsaProvenances[0].verified`, as the probe does: verified provenance for **26**
+  (all the npm repos, none of the PyPI ones);
+- reading `attestations[].verified`: **54**.
+
+The 5 misses (`googleapis/google-cloud-python`, `openai/openai-python`,
+`pandas-dev/pandas`, `pydantic/pydantic`, `python-pillow/Pillow`) all hit the endpoint's
+1,500-version limit, which 28 of the 59 responses reached. For four of them the 1,500
+entries are all Go module pseudo-versions (`GO_ORIGIN`), so the PyPI releases never appear;
+`google-cloud-python` is a monorepo with more than 1,500 PyPI versions.
 
 **Wrong repo links, fixed by attestations.** For `hatchling` and `rpds-py`, the first
 deps.dev `SOURCE_REPO` link is a GitHub Sponsors page (`github.com/sponsors/ofek`,
@@ -232,8 +245,10 @@ is the scanned directory itself.
 
 ## Related
 
-- Scorecard check docs: `Signed-Releases` looks only at GitHub release assets
-  (`docs/checks/internal/checks.yaml` in ossf/scorecard).
+- Scorecard check docs: the `Signed-Releases` score looks only at GitHub release assets
+  (`docs/checks/internal/checks.yaml` in ossf/scorecard). The experimental
+  `releasesHaveVerifiedProvenance` probe (`probes/releasesHaveVerifiedProvenance`,
+  `checks/raw/signed_releases.go`) reads npm provenance from deps.dev but is not scored.
 - ossf/scorecard#3038 (closed): proposed using deps.dev to see npm provenance.
 - ossf/scorecard#2684, #4080, #4667 and PR #5001: related rework and GitHub attestation
   support.

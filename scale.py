@@ -141,10 +141,12 @@ def repo_lookup(repos):
     def one(repo):
         status, body = study.get_json(f"https://api.deps.dev/v3/projects/{study.q(repo.lower())}:packageversions")
         if status != 200:
-            return repo, -1, 0
+            return repo, -1, 0, 0
         vs = body.get("versions", [])
         hit = sum(any(a.get("verified") for a in v.get("attestations") or []) for v in vs)
-        return repo, hit, len(vs)
+        # Scorecard's experimental releasesHaveVerifiedProvenance probe reads only slsaProvenances[0].verified
+        slsa = sum(bool(v.get("slsaProvenances")) and v["slsaProvenances"][0].get("verified", False) for v in vs)
+        return repo, hit, len(vs), slsa
     with ThreadPoolExecutor(8) as ex:
         return list(ex.map(one, sorted(repos)))
 
@@ -185,9 +187,10 @@ def write(name, rows, membership, missing, sc_missing, repos_queried, include_ro
         found = repo_lookup({r["scorecard_repo"] for r in rows if blind(r)})
         s["repo_side_lookup_of_not_credited_repos"] = {
             "repos": len(found),
-            "found_verified_attestation": sum(h > 0 for _, h, _ in found),
-            "list_capped_at_1500_versions": sum(n >= 1500 for _, _, n in found),
-            "missed": [f"{r} (versions listed: {n})" for r, h, n in found if h <= 0],
+            "found_verified_attestation": sum(h > 0 for _, h, _, _ in found),
+            "found_via_slsaProvenances_field": sum(sl > 0 for _, _, _, sl in found),
+            "list_capped_at_1500_versions": sum(n >= 1500 for _, _, n, _ in found),
+            "missed": [f"{r} (versions listed: {n})" for r, h, n, _ in found if h <= 0],
         }
     fname = "summary.json" if name == "top" else "intervals_pilot.json"
     with open(os.path.join(out, fname), "w", encoding="utf-8") as f:
