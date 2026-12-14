@@ -1,0 +1,214 @@
+{
+  "dependency_nodes": 648,
+  "with_verified_attestation": 190,
+  "with_scorecard": 435,
+  "attested_with_scorecard": 99,
+  "attested_but_signed_releases_le_0": 88,
+  "signed_releases_le_0_of_scored": 423,
+  "signed_releases_le_0_if_registry_provenance_counted": 335,
+  "attested_overall_score_lt_5": 12,
+  "attested_with_metadata_repo": 190,
+  "attestation_repo_ne_metadata_repo": 2,
+  "attested_without_metadata_repo": 0,
+  "unique_repos": {
+    "dependency_repos_with_scorecard": 303,
+    "attested_repos": 85,
+    "attested_repos_with_scorecard": 58,
+    "attested_repos_signed_releases_le_0": 47,
+    "repos_signed_releases_le_0": 291,
+    "repos_signed_releases_le_0_if_registry_provenance_counted": 249
+  },
+  "signed_releases_buckets_all_scored": {
+    "inconclusive(-1)": 413,
+    "0": 10,
+    "8-10": 10,
+    "1-7": 2
+  },
+  "signed_releases_buckets_attested": {
+    "inconclusive(-1)": 82,
+    "no_scorecard": 91,
+    "0": 6,
+    "8-10": 9,
+    "1-7": 2
+  },
+  "by_ecosystem": {
+    "npm": {
+      "dependency_nodes": 594,
+      "with_verified_attestation": 162,
+      "attested_but_signed_releases_le_0": 76
+    },
+    "pypi": {
+      "dependency_nodes": 54,
+      "with_verified_attestation": 28,
+      "attested_but_signed_releases_le_0": 12
+    }
+  },
+  "roots": [
+    "npm:express@5.3.0",
+    "npm:axios@1.22.0",
+    "npm:webpack@5.113.0",
+    "npm:eslint@10.17.0",
+    "npm:jest@30.5.2",
+    "npm:next@16.5.1",
+    "npm:mocha@12.0.3",
+    "npm:nodemon@3.1.14",
+    "npm:socket.io@4.8.4",
+    "npm:@babel/core@8.1.7",
+    "npm:@angular/core@22.3.3",
+    "pypi:requests@2.34.2",
+    "pypi:flask@3.1.3",
+    "pypi:django@6.1.4",
+    "pypi:pandas@3.1.2",
+    "pypi:scikit-learn@1.10.0",
+    "pypi:httpx@1.0.0.dev6",
+    "pypi:black@26.12.0",
+    "pypi:pytest@9.2.0",
+    "pypi:sphinx@9.2.0",
+    "pypi:celery@5.7.0"
+  ],
+  "roots_without_depsdev_graph": [
+    "npm:vite@8.4.3",
+    "pypi:fastapi@0.168.1",
+    "pypi:boto3@1.45.0"
+  ],
+  "unique_scorecard_repos_queried": 393,
+  "scorecard_404_or_non_github": 74,
+  "blind_spot_reasons": {
+    "no releases found": 82,
+    "Project has not signed or included provenance with any releases.": 6
+  },
+  "attestation_repo_mismatches": [
+    "npm:next@16.5.1 metadata=(none) attestation=github.com/vercel/next.js",
+    "pypi:numpy@2.5.5 metadata=github.com/numpy/numpy attestation=github.com/numpy/numpy-release",
+    "pypi:scikit-learn@1.10.0 metadata=github.com/scikit-learn/scikit-learn attestation=github.com/scikit-learn/scikit-learn-release",
+    "pypi:scipy@1.18.1 metadata=github.com/scipy/scipy attestation=github.com/scipy/scipy-release"
+  ],
+  "roots_table": [
+    {
+      "root": "npm:@angular/core@22.3.3",
+      "has_verified_attestation": false,
+      "signed_releases": -1,
+      "overall_score": 7.7
+    },
+    {
+      "root": "npm:@babel/core@8.1.7",
+      "has_verified_attestation": true,
+      "signed_releases": -1,
+      "overall_score": 6.9
+    },
+    {
+      "root": "npm:axios@1.22.0",
+      "has_verified_attestation": true,
+      "signed_releases": -1,
+      "overall_score": 7.4
+    },
+    {
+      "root": "npm:eslint@10.17.0",
+      "has_verified_attestation": false,
+      "signed_releases": -1,
+      "overall_score": 6.6
+    },
+    {
+      "root": "npm:express@5.3.0",
+      "has_verified_attestation": false,
+      "signed_releases": -1,
+      "overall_score": 8.9
+    },
+    {
+      "root": "npm:jest@30.5.2",
+      "has_verified_attestation": false,
+      "signed_releases": null,
+      "overall_score": null
+    },
+    {
+      "root": "npm:mocha@12.0.3",
+      "has_verified_attestation": true,
+      "signed_releases": -1,
+      "overall_score": 6.2
+    },
+    {
+      "root": "npm:next@16.5.1",
+      "has_verified_attestation": true,
+      "signed_releases": -1,
+      "overall_score": 6.1
+    },
+    {
+      "root": "npm:nodemon@3.1.14",
+      "has_verified_attestation": true,
+      "signed_releases": -1,
+      "overall_score": 4
+    },
+    {
+      "root": "npm:socket.io@4.8.4",
+      "has_verified_attestation": true,
+      "signed_releases": -1,
+      "overall_score": 6.7
+    },
+    {
+      "root": "npm:webpack@5.113.0",
+      "has_verified_attestation": true,
+      "signed_releases": -1,
+      "overall_score": 7.2
+    },
+    {
+      "root": "pypi:black@26.12.0",
+      "has_verified_attestation": true,
+      "signed_releases": 4,
+      "overall_score": 7.9
+    },
+    {
+      "root": "pypi:celery@5.7.0",
+      "has_verified_attestation": false,
+      "signed_releases": -1,
+      "overall_score": 7.1
+    },
+    {
+      "root": "pypi:django@6.1.4",
+      "has_verified_attestation": false,
+      "signed_releases": -1,
+      "overall_score": 6.8
+    },
+    {
+      "root": "pypi:flask@3.1.3",
+      "has_verified_attestation": true,
+      "signed_releases": 6,
+      "overall_score": 7.1
+    },
+    {
+      "root": "pypi:httpx@1.0.0.dev6",
+      "has_verified_attestation": false,
+      "signed_releases": null,
+      "overall_score": null
+    },
+    {
+      "root": "pypi:pandas@3.1.2",
+      "has_verified_attestation": true,
+      "signed_releases": 0,
+      "overall_score": 7.8
+    },
+    {
+      "root": "pypi:pytest@9.2.0",
+      "has_verified_attestation": true,
+      "signed_releases": 10,
+      "overall_score": 7.9
+    },
+    {
+      "root": "pypi:requests@2.34.2",
+      "has_verified_attestation": true,
+      "signed_releases": 0,
+      "overall_score": 7.7
+    },
+    {
+      "root": "pypi:scikit-learn@1.10.0",
+      "has_verified_attestation": true,
+      "signed_releases": -1,
+      "overall_score": 9.4
+    },
+    {
+      "root": "pypi:sphinx@9.2.0",
+      "has_verified_attestation": true,
+      "signed_releases": -1,
+      "overall_score": 5.8
+    }
+  ]
+}
