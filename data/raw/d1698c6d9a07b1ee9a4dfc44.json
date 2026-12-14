@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/systems/pypi/packages/multidict/versions/7.2.1:dependencies", "status": 200, "fetched": "2026-12-14T23:23:47Z", "body": {"nodes": [{"versionKey": {"system": "PYPI", "name": "multidict", "version": "7.2.1"}, "bundled": false, "relation": "SELF", "errors": []}], "edges": [], "error": ""}}

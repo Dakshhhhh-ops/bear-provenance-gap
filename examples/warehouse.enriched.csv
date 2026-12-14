@@ -1,0 +1,184 @@
+purl,status,has_verified_attestation,attestation_types,attestation_repo,metadata_repo,repo_mismatch,scorecard_repo,signed_releases,signed_releases_reason
+pkg:pypi/alembic@1.20.1,ok,False,,,github.com/sqlalchemy/alembic,False,github.com/sqlalchemy/alembic,-1,no releases found
+pkg:pypi/alembic-postgresql-enum@1.11.1,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/pogchamp-company/alembic-postgresql-enum,github.com/pogchamp-company/alembic-postgresql-enum,False,,,
+pkg:pypi/amqp@5.4.2,ok,False,,,github.com/celery/py-amqp,False,github.com/celery/py-amqp,-1,no releases found
+pkg:pypi/annotated-types@0.8.0,ok,False,,,github.com/annotated-types/annotated-types,False,github.com/annotated-types/annotated-types,-1,no releases found
+pkg:pypi/argon2-cffi@25.1.0,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/hynek/argon2-cffi,github.com/hynek/argon2-cffi,False,github.com/hynek/argon2-cffi,-1,no releases found
+pkg:pypi/argon2-cffi-bindings@26.1.0,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/hynek/argon2-cffi-bindings,github.com/hynek/argon2-cffi-bindings,False,github.com/hynek/argon2-cffi-bindings,-1,no releases found
+pkg:pypi/attrs@26.1.0,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/python-attrs/attrs,github.com/python-attrs/attrs,False,github.com/python-attrs/attrs,-1,no releases found
+pkg:pypi/automat@25.4.16,ok,False,,,github.com/glyph/automat,False,github.com/glyph/automat,-1,no releases found
+pkg:pypi/b2sdk@2.13.6,ok,False,,,github.com/backblaze/b2-sdk-python,False,,,
+pkg:pypi/babel@2.19.0,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/python-babel/babel,github.com/python-babel/babel,False,github.com/python-babel/babel,0,Project has not signed or included provenance with any releases.
+pkg:pypi/bcrypt@5.0.0,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/pyca/bcrypt,github.com/pyca/bcrypt,False,github.com/pyca/bcrypt,-1,no releases found
+pkg:pypi/billiard@4.3.2,ok,False,,,github.com/celery/billiard,False,github.com/celery/billiard,-1,no releases found
+pkg:pypi/boto3@1.43.22,ok,False,,,github.com/boto/boto3,False,github.com/boto/boto3,-1,no releases found
+pkg:pypi/botocore@1.43.22,ok,False,,,github.com/boto/botocore,False,github.com/boto/botocore,-1,no releases found
+pkg:pypi/cachetools@7.2.8,ok,False,,,github.com/tkem/cachetools,False,github.com/tkem/cachetools,-1,no releases found
+pkg:pypi/cattrs@26.2.1,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/python-attrs/cattrs,github.com/python-attrs/cattrs,False,github.com/python-attrs/cattrs,-1,no releases found
+pkg:pypi/cbor2@6.2.0.post2,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/agronholm/cbor2,github.com/agronholm/cbor2,False,github.com/agronholm/cbor2,-1,no releases found
+pkg:pypi/celery@5.6.3,ok,False,,,github.com/celery/celery,False,github.com/celery/celery,-1,no releases found
+pkg:pypi/celery-redbeat@2.4.2,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/sibson/redbeat,github.com/sibson/redbeat,False,github.com/sibson/redbeat,8,5 out of the last 5 releases have a total of 5 signed artifacts.
+pkg:pypi/certifi@2026.11.20,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/certifi/python-certifi,github.com/certifi/python-certifi,False,,,
+pkg:pypi/cffi@2.1.1,ok,False,,,github.com/python-cffi/cffi,False,github.com/python-cffi/cffi,-1,no releases found
+pkg:pypi/chardet@7.7.0,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/chardet/chardet,github.com/chardet/chardet,False,github.com/chardet/chardet,-1,no releases found
+pkg:pypi/charset-normalizer@3.5.2,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/jawah/charset_normalizer,github.com/jawah/charset_normalizer,False,github.com/jawah/charset_normalizer,10,5 out of the last 5 releases have a total of 5 signed artifacts.
+pkg:pypi/click@8.5.1,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/pallets/click,github.com/pallets/click,False,github.com/pallets/click,0,Project has not signed or included provenance with any releases.
+pkg:pypi/click-didyoumean@0.3.1,ok,False,,,github.com/click-contrib/click-didyoumean,False,,,
+pkg:pypi/click-plugins@1.1.1.2,ok,False,,,github.com/click-contrib/click-plugins,False,github.com/click-contrib/click-plugins,0,Project has not signed or included provenance with any releases.
+pkg:pypi/click-repl@0.4.1,ok,False,,,github.com/click-contrib/click-repl,False,,,
+pkg:pypi/comrak@0.0.16,ok,False,,,github.com/lmmx/comrak,False,,,
+pkg:pypi/cryptography@50.0.2,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/pyca/cryptography,github.com/pyca/cryptography,False,github.com/pyca/cryptography,-1,no releases found
+pkg:pypi/cssselect@1.6.0,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/scrapy/cssselect,github.com/scrapy/cssselect,False,github.com/scrapy/cssselect,-1,no releases found
+pkg:pypi/cssutils@2.15.0,ok,False,,,github.com/jaraco/cssutils,False,github.com/jaraco/cssutils,-1,no releases found
+pkg:pypi/datadog@0.56.0,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/datadog/datadogpy,github.com/datadog/datadogpy,False,github.com/DataDog/datadogpy,-1,no releases found
+pkg:pypi/deprecated@3.0.1,ok,False,,,github.com/laurent-laporte-pro/deprecated,False,,,
+pkg:pypi/disposable-email-domains@0.0.300,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/disposable-email-domains/python-disposable-email-domains,github.com/disposable-email-domains/disposable-email-domains,True,github.com/disposable-email-domains/disposable-email-domains,-1,no releases found
+pkg:pypi/dnspython@2.9.2,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/rthalley/dnspython,github.com/rthalley/dnspython,False,github.com/rthalley/dnspython,0,Project has not signed or included provenance with any releases.
+pkg:pypi/docutils@0.23.1,ok,False,,,,False,,,
+pkg:pypi/email-validator@2.4.0,ok,False,,,github.com/joshdata/python-email-validator,False,,,
+pkg:pypi/encutils@1.0.0,ok,False,,,github.com/coherent-oss/encutils,False,,,
+pkg:pypi/events@0.5,ok,False,,,github.com/pyeve/events,False,,,
+pkg:pypi/filelock@4.3.0,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/tox-dev/filelock,github.com/tox-dev/filelock,False,github.com/tox-dev/filelock,-1,no releases found
+pkg:pypi/forcediphttpsadapter@1.1.0,ok,False,,,github.com/roadmaster/forcediphttpsadapter,False,,,
+pkg:pypi/github-reserved-names@2026.6.1,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/julian/github-reserved-names,github.com/julian/github-reserved-names,False,,,
+pkg:pypi/google-api-core@2.34.0,ok,True,https://docs.pypi.org/attestations/publish/v1,,github.com/googleapis/google-cloud-python,False,github.com/googleapis/google-cloud-python,-1,no releases found
+pkg:pypi/google-auth@2.56.3,ok,True,https://docs.pypi.org/attestations/publish/v1,,github.com/googleapis/google-cloud-python,False,github.com/googleapis/google-cloud-python,-1,no releases found
+pkg:pypi/google-cloud-bigquery@3.47.0,ok,True,https://docs.pypi.org/attestations/publish/v1,,github.com/googleapis/google-cloud-python,False,github.com/googleapis/google-cloud-python,-1,no releases found
+pkg:pypi/google-cloud-core@2.8.0,ok,True,https://docs.pypi.org/attestations/publish/v1,,github.com/googleapis/google-cloud-python,False,github.com/googleapis/google-cloud-python,-1,no releases found
+pkg:pypi/google-cloud-storage@3.17.2,ok,True,https://docs.pypi.org/attestations/publish/v1,,github.com/googleapis/google-cloud-python,False,github.com/googleapis/google-cloud-python,-1,no releases found
+pkg:pypi/google-crc32c@1.9.0,ok,False,,,github.com/googleapis/python-crc32c,False,github.com/googleapis/python-crc32c,-1,no releases found
+pkg:pypi/google-resumable-media@2.11.0,ok,True,https://docs.pypi.org/attestations/publish/v1,,github.com/googleapis/google-cloud-python,False,github.com/googleapis/google-cloud-python,-1,no releases found
+pkg:pypi/googleapis-common-protos@1.76.0,ok,True,https://docs.pypi.org/attestations/publish/v1,,github.com/googleapis/google-cloud-python,False,github.com/googleapis/google-cloud-python,-1,no releases found
+pkg:pypi/greenlet@3.5.6,ok,False,,,github.com/python-greenlet/greenlet,False,github.com/python-greenlet/greenlet,-1,no releases found
+pkg:pypi/grpcio@1.85.1,ok,False,,,github.com/grpc/grpc,False,github.com/grpc/grpc,-1,no releases found
+pkg:pypi/grpcio-status@1.85.1,ok,False,,,,False,,,
+pkg:pypi/hiredis@3.5.0,ok,False,,,github.com/redis/hiredis-py,False,github.com/redis/hiredis-py,-1,no releases found
+pkg:pypi/humanize@4.17.0,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/python-humanize/humanize,github.com/python-humanize/humanize,False,github.com/python-humanize/humanize,-1,no releases found
+pkg:pypi/hupper@1.12.1,ok,False,,,github.com/pylons/hupper,False,,,
+pkg:pypi/id@1.6.1,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/di/id,github.com/di/id,False,github.com/di/id,10,5 out of the last 5 releases have a total of 7 signed artifacts.
+pkg:pypi/idna@3.20,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/kjd/idna,github.com/kjd/idna,False,github.com/kjd/idna,8,5 out of the last 5 releases have a total of 5 signed artifacts.
+pkg:pypi/isodate@0.7.2,ok,False,,,github.com/gweis/isodate,False,github.com/gweis/isodate,-1,no releases found
+pkg:pypi/itsdangerous@2.2.0,ok,False,,,github.com/pallets/itsdangerous,False,github.com/pallets/itsdangerous,10,1 out of the last 1 releases have a total of 1 signed artifacts.
+pkg:pypi/jinja2@3.1.6,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/pallets/jinja,github.com/pallets/jinja,False,github.com/pallets/jinja,10,4 out of the last 4 releases have a total of 4 signed artifacts.
+pkg:pypi/jmespath@1.1.0,ok,False,,,github.com/jmespath/jmespath.py,False,github.com/jmespath/jmespath.py,-1,no releases found
+pkg:pypi/jsonschema@4.26.0,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/python-jsonschema/jsonschema,github.com/python-jsonschema/jsonschema,False,github.com/python-jsonschema/jsonschema,0,Project has not signed or included provenance with any releases.
+pkg:pypi/jsonschema-path@0.4.6,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/p1c2u/jsonschema-path,github.com/p1c2u/jsonschema-path,False,,,
+pkg:pypi/jsonschema-specifications@2025.9.1,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/python-jsonschema/jsonschema-specifications,github.com/python-jsonschema/jsonschema-specifications,False,github.com/python-jsonschema/jsonschema-specifications,0,Project has not signed or included provenance with any releases.
+pkg:pypi/kombu@5.6.2,ok,False,,,github.com/celery/kombu,False,github.com/celery/kombu,-1,no releases found
+pkg:pypi/lazy-object-proxy@1.13.0,ok,False,,,github.com/ionelmc/python-lazy-object-proxy,False,github.com/ionelmc/python-lazy-object-proxy,-1,no releases found
+pkg:pypi/legacy-cgi@2.6.4,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/jackrosenthal/legacy-cgi,github.com/jackrosenthal/legacy-cgi,False,,,
+pkg:pypi/limits@5.8.0,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/alisaifee/limits,github.com/alisaifee/limits,False,github.com/alisaifee/limits,0,Project has not signed or included provenance with any releases.
+pkg:pypi/linehaul@1.0.3,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/pypi/linehaul-cloud-function,github.com/pypi/linehaul-cloud-function,False,,,
+pkg:pypi/logfury@1.0.1,ok,False,,,github.com/reef-technologies/logfury,False,github.com/reef-technologies/logfury,0,Project has not signed or included provenance with any releases.
+pkg:pypi/lxml@6.2.1,ok,False,,,github.com/lxml/lxml,False,github.com/lxml/lxml,0,Project has not signed or included provenance with any releases.
+pkg:pypi/mako@1.4.3,ok,False,,,github.com/sqlalchemy/mako,False,github.com/sqlalchemy/mako,-1,no releases found
+pkg:pypi/markdown-it-py@4.2.0,ok,False,,,github.com/executablebooks/markdown-it-py,False,github.com/executablebooks/markdown-it-py,-1,no releases found
+pkg:pypi/markupsafe@3.0.4,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/pallets/markupsafe,github.com/pallets/markupsafe,False,github.com/pallets/markupsafe,6,3 out of the last 5 releases have a total of 3 signed artifacts.
+pkg:pypi/mdurl@0.1.2,ok,False,,,github.com/executablebooks/mdurl,False,github.com/executablebooks/mdurl,-1,no releases found
+pkg:pypi/more-itertools@11.2.1,ok,False,,,github.com/more-itertools/more-itertools,False,github.com/more-itertools/more-itertools,0,Project has not signed or included provenance with any releases.
+pkg:pypi/msgpack@1.2.4,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/msgpack/msgpack-python,github.com/msgpack/msgpack-python,False,github.com/msgpack/msgpack-python,-1,no releases found
+pkg:pypi/natsort@8.4.0,ok,False,,,github.com/sethmmorton/natsort,False,,,
+pkg:pypi/nh3@0.3.8,ok,False,,,github.com/messense/nh3,False,github.com/messense/nh3,-1,no releases found
+pkg:pypi/openapi-core@0.23.1,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/python-openapi/openapi-core,github.com/python-openapi/openapi-core,False,,,
+pkg:pypi/openapi-schema-validator@0.8.1,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/python-openapi/openapi-schema-validator,github.com/python-openapi/openapi-schema-validator,False,,,
+pkg:pypi/openapi-spec-validator@0.8.5,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/python-openapi/openapi-spec-validator,github.com/python-openapi/openapi-spec-validator,False,,,
+pkg:pypi/opensearch-protobufs@1.2.0,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/opensearch-project/opensearch-protobufs,github.com/opensearch-project/opensearch-protobufs,False,,,
+pkg:pypi/opensearch-py@3.2.0,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/opensearch-project/opensearch-py,github.com/opensearch-project/opensearch-py,False,github.com/opensearch-project/opensearch-py,0,Project has not signed or included provenance with any releases.
+pkg:pypi/packaging@26.4,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/pypa/packaging,github.com/pypa/packaging,False,github.com/pypa/packaging,-1,no releases found
+pkg:pypi/packaging-legacy@23.0.post0,ok,False,,,github.com/di/packaging_legacy,False,,,
+pkg:pypi/paginate@0.5.7,ok,False,,,github.com/signum/paginate,False,,,
+pkg:pypi/paginate-sqlalchemy@0.3.1,ok,False,,,github.com/pylons/paginate_sqlalchemy,False,,,
+pkg:pypi/passlib@1.9.6,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/notypecheck/passlib,github.com/notypecheck/passlib,False,,,
+pkg:pypi/pastedeploy@3.1.0,ok,False,,,github.com/pylons/pastedeploy,False,,,
+pkg:pypi/pathable@0.5.0,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/p1c2u/pathable,github.com/p1c2u/pathable,False,github.com/p1c2u/pathable,-1,no releases found
+pkg:pypi/plaster@1.1.2,ok,False,,,,False,,,
+pkg:pypi/plaster-pastedeploy@1.0.1,ok,False,,,github.com/pylons/plaster_pastedeploy,False,,,
+pkg:pypi/platformdirs@4.14.9,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/tox-dev/platformdirs,github.com/tox-dev/platformdirs,False,github.com/tox-dev/platformdirs,-1,no releases found
+pkg:pypi/premailer@3.10.0,ok,False,,,github.com/peterbe/premailer,False,github.com/peterbe/premailer,-1,no releases found
+pkg:pypi/prompt-toolkit@3.0.53,ok,False,,,github.com/prompt-toolkit/python-prompt-toolkit,False,github.com/prompt-toolkit/python-prompt-toolkit,-1,no releases found
+pkg:pypi/proto-plus@1.29.0,ok,True,https://docs.pypi.org/attestations/publish/v1,,github.com/googleapis/google-cloud-python,False,github.com/googleapis/google-cloud-python,-1,no releases found
+pkg:pypi/protobuf@7.36.2,ok,False,,,,False,,,
+pkg:pypi/psycopg@3.3.9,ok,False,,,github.com/psycopg/psycopg,False,github.com/psycopg/psycopg,-1,no releases found
+pkg:pypi/psycopg-binary@3.3.9,ok,False,,,github.com/psycopg/psycopg,False,github.com/psycopg/psycopg,-1,no releases found
+pkg:pypi/pyasn1@0.6.5,ok,False,,,github.com/pyasn1/pyasn1,False,github.com/pyasn1/pyasn1,0,Project has not signed or included provenance with any releases.
+pkg:pypi/pyasn1-modules@0.4.2,ok,False,,,github.com/pyasn1/pyasn1-modules,False,,,
+pkg:pypi/pycparser@3.12,ok,False,,,github.com/eliben/pycparser,False,github.com/eliben/pycparser,-1,no releases found
+pkg:pypi/pydantic@2.14.4,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/pydantic/pydantic,github.com/pydantic/pydantic,False,github.com/pydantic/pydantic,-1,no releases found
+pkg:pypi/pydantic-core@2.50.5,ok,False,,,github.com/pydantic/pydantic,False,github.com/pydantic/pydantic,-1,no releases found
+pkg:pypi/pydantic-settings@2.16.2,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/pydantic/pydantic-settings,github.com/pydantic/pydantic-settings,False,,,
+pkg:pypi/pygments@2.21.0,ok,False,,,github.com/pygments/pygments,False,github.com/pygments/pygments,-1,no releases found
+pkg:pypi/pyjwt@2.15.1,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/jpadilla/pyjwt,github.com/jpadilla/pyjwt,False,github.com/jpadilla/pyjwt,-1,no releases found
+pkg:pypi/pymacaroons@0.13.0,ok,False,,,github.com/ecordell/pymacaroons,False,github.com/ecordell/pymacaroons,-1,no releases found
+pkg:pypi/pynacl@1.6.2,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/pyca/pynacl,github.com/pyca/pynacl,False,github.com/pyca/pynacl,-1,no releases found
+pkg:pypi/pyopenssl@26.4.0,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/pyca/pyopenssl,github.com/pyca/pyopenssl,False,github.com/pyca/pyopenssl,-1,no releases found
+pkg:pypi/pyparsing@3.3.3,ok,False,,,github.com/pyparsing/pyparsing,False,github.com/pyparsing/pyparsing,0,Project has not signed or included provenance with any releases.
+pkg:pypi/pypi-attestations@0.0.29,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/pypi/pypi-attestations,github.com/pypi/pypi-attestations,False,,,
+pkg:pypi/pyqrcode-binary@1.2.1,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/di/pyqrcode-binary,github.com/di/pyqrcode-binary,False,,,
+pkg:pypi/pyramid@2.1,ok,False,,,github.com/pylons/pyramid,False,,,
+pkg:pypi/pyramid-jinja2@2.11,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/pylons/pyramid_jinja2,github.com/pylons/pyramid_jinja2,False,github.com/Pylons/pyramid_jinja2,0,Project has not signed or included provenance with any releases.
+pkg:pypi/pyramid-mailer@0.15.1,ok,False,,,,False,,,
+pkg:pypi/pyramid-openapi3@0.23.0,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/pylons/pyramid_openapi3,github.com/pylons/pyramid_openapi3,False,github.com/Pylons/pyramid_openapi3,0,Project has not signed or included provenance with any releases.
+pkg:pypi/pyramid-redirect@0.4,ok,False,,,github.com/teamniteo/pyramid_redirect,False,,,
+pkg:pypi/pyramid-retry@2.2,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/pylons/pyramid_retry,github.com/pylons/pyramid_retry,False,github.com/Pylons/pyramid_retry,0,Project has not signed or included provenance with any releases.
+pkg:pypi/pyramid-rpc@0.8,ok,False,,,,False,,,
+pkg:pypi/pyramid-services@2.2,ok,False,,,github.com/mmerickel/pyramid_services,False,github.com/mmerickel/pyramid_services,-1,no releases found
+pkg:pypi/pyramid-tm@2.7,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/pylons/pyramid_tm,github.com/pylons/pyramid_tm,False,github.com/Pylons/pyramid_tm,0,Project has not signed or included provenance with any releases.
+pkg:pypi/python-dateutil@2.9.0.post0,ok,False,,,github.com/dateutil/dateutil,False,github.com/dateutil/dateutil,0,Project has not signed or included provenance with any releases.
+pkg:pypi/python-dotenv@1.2.4,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/theskumar/python-dotenv,github.com/theskumar/python-dotenv,False,github.com/theskumar/python-dotenv,-1,no releases found
+pkg:pypi/python-slugify@9.2.0,ok,False,,,github.com/un33k/python-slugify,False,github.com/un33k/python-slugify,-1,no releases found
+pkg:pypi/pytz@2026.6,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/stub42/pytz,github.com/stub42/pytz,False,github.com/stub42/pytz,0,Project has not signed or included provenance with any releases.
+pkg:pypi/pyyaml@6.0.4,ok,False,,,github.com/yaml/pyyaml,False,github.com/yaml/pyyaml,-1,no releases found
+pkg:pypi/readme-renderer@46.0,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/pypa/readme_renderer,github.com/pypa/readme_renderer,False,github.com/pypa/readme_renderer,-1,no releases found
+pkg:pypi/redis@6.4.0,ok,False,,,github.com/redis/redis-py,False,github.com/redis/redis-py,-1,no releases found
+pkg:pypi/referencing@0.37.0,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/python-jsonschema/referencing,github.com/python-jsonschema/referencing,False,github.com/python-jsonschema/referencing,0,Project has not signed or included provenance with any releases.
+pkg:pypi/repoze-sendmail@4.5,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/repoze/repoze.sendmail,github.com/repoze/repoze.sendmail,False,,,
+pkg:pypi/requests@2.34.2,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/psf/requests,github.com/psf/requests,False,github.com/psf/requests,0,Project has not signed or included provenance with any releases.
+pkg:pypi/requests-file@3.0.1,ok,False,,,,False,,,
+pkg:pypi/rfc3161-client@1.0.9,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/trailofbits/rfc3161-client,github.com/trailofbits/rfc3161-client,False,,,
+pkg:pypi/rfc3339-validator@0.1.4,ok,False,,,github.com/naimetti/rfc3339-validator,False,github.com/naimetti/rfc3339-validator,-1,no releases found
+pkg:pypi/rfc3986@2.0.0,ok,False,,,,False,,,
+pkg:pypi/rfc8785@0.1.4,ok,False,,,github.com/trailofbits/rfc8785.py,False,,,
+pkg:pypi/rich@15.0.0,ok,False,,,github.com/textualize/rich,False,,,
+pkg:pypi/rpds-py@2026.9.1,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/crate-py/rpds,github.com/sponsors/julian,True,,,
+pkg:pypi/s3transfer@0.18.0,ok,False,,,github.com/boto/s3transfer,False,github.com/boto/s3transfer,-1,no releases found
+pkg:pypi/securesystemslib@1.6.0,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/secure-systems-lab/securesystemslib,github.com/secure-systems-lab/securesystemslib,False,github.com/secure-systems-lab/securesystemslib,6,3 out of the last 5 releases have a total of 0 signed artifacts and 3 immutable releases.
+pkg:pypi/sentry-sdk@3.0.2,ok,False,,,github.com/getsentry/sentry-python,False,github.com/getsentry/sentry-python,0,Project has not signed or included provenance with any releases.
+pkg:pypi/setuptools@81.0.0,ok,False,,,github.com/pypa/setuptools,False,github.com/pypa/setuptools,-1,no releases found
+pkg:pypi/sigstore@4.5.1,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/sigstore/sigstore-python,github.com/sigstore/sigstore-python,False,github.com/sigstore/sigstore-python,0,Project has not signed or included provenance with any releases.
+pkg:pypi/sigstore-models@0.0.6,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/astral-sh/sigstore-models,github.com/astral-sh/sigstore-models,False,,,
+pkg:pypi/sigstore-rekor-types@0.0.18,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/trailofbits/sigstore-rekor-types,github.com/trailofbits/sigstore-rekor-types,False,,,
+pkg:pypi/six@1.17.0,ok,False,,,github.com/benjaminp/six,False,github.com/benjaminp/six,-1,no releases found
+pkg:pypi/sqlalchemy@2.1.0,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/sqlalchemy/sqlalchemy,github.com/sqlalchemy/sqlalchemy,False,github.com/sqlalchemy/sqlalchemy,0,Project has not signed or included provenance with any releases.
+pkg:pypi/stdlib-list@0.12.0,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/pypi/stdlib-list,github.com/pypi/stdlib-list,False,,,
+pkg:pypi/stripe@11.6.0,ok,False,,,github.com/stripe/stripe-python,False,github.com/stripe/stripe-python,-1,no releases found
+pkg:pypi/structlog@26.1.0,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/hynek/structlog,github.com/hynek/structlog,False,github.com/hynek/structlog,-1,no releases found
+pkg:pypi/tenacity@9.2.1,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/jd/tenacity,github.com/jd/tenacity,False,github.com/jd/tenacity,-1,no releases found
+pkg:pypi/text-unidecode@1.3,ok,False,,,github.com/kmike/text-unidecode,False,github.com/kmike/text-unidecode,-1,no releases found
+pkg:pypi/tldextract@5.4.0,ok,False,,,github.com/john-kurkowski/tldextract,False,github.com/john-kurkowski/tldextract,-1,no releases found
+pkg:pypi/transaction@5.1,ok,False,,,github.com/zopefoundation/transaction,False,github.com/zopefoundation/transaction,-1,no releases found
+pkg:pypi/translationstring@1.4,ok,False,,,github.com/pylons/translationstring,False,,,
+pkg:pypi/trove-classifiers@2026.9.21.13,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/pypa/trove-classifiers,github.com/pypa/trove-classifiers,False,github.com/pypa/trove-classifiers,-1,no releases found
+pkg:pypi/tuf@7.0.1,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/theupdateframework/python-tuf,github.com/theupdateframework/python-tuf,False,github.com/theupdateframework/python-tuf,3,2 out of the last 5 releases have a total of 2 signed artifacts.
+pkg:pypi/typing-extensions@4.16.0,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/python/typing_extensions,github.com/python/typing_extensions,False,github.com/python/typing_extensions,-1,no releases found
+pkg:pypi/typing-inspection@0.4.5,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/pydantic/typing-inspection,github.com/pydantic/typing-inspection,False,,,
+pkg:pypi/tzdata@2026.6,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/python/tzdata,github.com/python/tzdata,False,github.com/python/tzdata,-1,no releases found
+pkg:pypi/tzlocal@5.4.5,ok,False,,,github.com/regebro/tzlocal,False,github.com/regebro/tzlocal,-1,no releases found
+pkg:pypi/ua-parser@1.0.2,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/ua-parser/uap-python,github.com/ua-parser/uap-python,False,github.com/ua-parser/uap-python,-1,no releases found
+pkg:pypi/ua-parser-builtins@202610,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/ua-parser/uap-python,github.com/ua-parser/uap-python,False,github.com/ua-parser/uap-python,-1,no releases found
+pkg:pypi/urllib3@2.8.0,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/urllib3/urllib3,github.com/urllib3/urllib3,False,github.com/urllib3/urllib3,2,1 out of the last 5 releases have a total of 0 signed artifacts and 1 immutable releases.
+pkg:pypi/venusian@3.1.1,ok,False,,,,False,,,
+pkg:pypi/vine@5.1.0,ok,False,,,github.com/celery/vine,False,github.com/celery/vine,-1,no releases found
+pkg:pypi/wcwidth@0.9.4,ok,False,,,github.com/jquast/wcwidth,False,github.com/jquast/wcwidth,-1,no releases found
+pkg:pypi/webauthn@3.0.1,ok,False,,,github.com/duo-labs/py_webauthn,False,github.com/duo-labs/py_webauthn,-1,no releases found
+pkg:pypi/webob@1.8.11,ok,False,,,,False,,,
+pkg:pypi/werkzeug@3.1.9,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/pallets/werkzeug,github.com/pallets/werkzeug,False,github.com/pallets/werkzeug,0,Project has not signed or included provenance with any releases.
+pkg:pypi/whitenoise@6.12.0,ok,False,,,github.com/evansd/whitenoise,False,github.com/evansd/whitenoise,-1,no releases found
+pkg:pypi/wired@0.4,ok,False,,,github.com/mmerickel/wired,False,,,
+pkg:pypi/wrapt@2.5.2,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/grahamdumpleton/wrapt,github.com/grahamdumpleton/wrapt,False,github.com/GrahamDumpleton/wrapt,0,Project has not signed or included provenance with any releases.
+pkg:pypi/wtforms@3.3.2,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/pallets-eco/wtforms,github.com/pallets-eco/wtforms,False,,,
+pkg:pypi/yara-x@1.25.0,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/virustotal/yara-x,github.com/virustotal/yara-x,False,,,
+pkg:pypi/zope-deprecation@6.0,ok,False,,,github.com/zopefoundation/zope.deprecation,False,github.com/zopefoundation/zope.deprecation,-1,no releases found
+pkg:pypi/zope-interface@8.7,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/zopefoundation/zope.interface,github.com/zopefoundation/zope.interface,False,github.com/zopefoundation/zope.interface,-1,no releases found
+pkg:pypi/zope-sqlalchemy@4.2,ok,True,https://docs.pypi.org/attestations/publish/v1,github.com/zopefoundation/zope.sqlalchemy,github.com/zopefoundation/zope.sqlalchemy,False,github.com/zopefoundation/zope.sqlalchemy,-1,no releases found
+pkg:pypi/zxcvbn@4.5.0,ok,False,,,github.com/dwolfhub/zxcvbn-python,False,github.com/dwolfhub/zxcvbn-python,-1,no releases found
+,unsupported,,,,,,,,

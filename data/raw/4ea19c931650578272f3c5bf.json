@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/systems/npm/packages/zod/versions/4.6.7:dependencies", "status": 200, "fetched": "2026-12-14T23:23:35Z", "body": {"nodes": [{"versionKey": {"system": "NPM", "name": "zod", "version": "4.6.7"}, "bundled": false, "relation": "SELF", "errors": []}], "edges": [], "error": ""}}

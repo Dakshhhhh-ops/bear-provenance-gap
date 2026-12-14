@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/systems/npm/packages/semver/versions/7.8.6:dependencies", "status": 200, "fetched": "2026-12-14T23:23:32Z", "body": {"nodes": [{"versionKey": {"system": "NPM", "name": "semver", "version": "7.8.6"}, "bundled": false, "relation": "SELF", "errors": []}], "edges": [], "error": ""}}

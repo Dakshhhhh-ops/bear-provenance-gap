@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/systems/npm/packages/%40esbuild%2Flinux-x64/versions/0.28.2:dependencies", "status": 200, "fetched": "2026-12-14T23:23:38Z", "body": {"nodes": [{"versionKey": {"system": "NPM", "name": "@esbuild/linux-x64", "version": "0.28.2"}, "bundled": false, "relation": "SELF", "errors": []}], "edges": [], "error": ""}}

@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/systems/npm/packages/globals/versions/17.15.0:dependencies", "status": 200, "fetched": "2026-12-14T23:23:42Z", "body": {"nodes": [{"versionKey": {"system": "NPM", "name": "globals", "version": "17.15.0"}, "bundled": false, "relation": "SELF", "errors": []}], "edges": [], "error": ""}}

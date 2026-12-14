@@ -1,0 +1,312 @@
+system,name,version,is_root,inherited_by_roots,has_verified_attestation,attestation_types,attestation_repo,metadata_repo,published,scorecard_repo,scorecard_date,overall_score,signed_releases,signed_releases_reason
+npm,@babel/code-frame,8.1.5,False,1,True,https://slsa.dev/provenance/v1,github.com/babel/babel,github.com/babel/babel,2026-12-02T16:43:14Z,github.com/babel/babel,2026-11-30,6.9,-1,no releases found
+npm,@babel/generator,8.1.7,False,1,True,https://slsa.dev/provenance/v1,github.com/babel/babel,github.com/babel/babel,2026-12-11T15:04:26Z,github.com/babel/babel,2026-11-30,6.9,-1,no releases found
+npm,@babel/helper-string-parser,8.1.5,False,4,True,https://slsa.dev/provenance/v1,github.com/babel/babel,github.com/babel/babel,2026-12-02T16:42:51Z,github.com/babel/babel,2026-11-30,6.9,-1,no releases found
+npm,@babel/helper-validator-identifier,8.1.5,False,5,True,https://slsa.dev/provenance/v1,github.com/babel/babel,github.com/babel/babel,2026-12-02T16:42:55Z,github.com/babel/babel,2026-11-30,6.9,-1,no releases found
+npm,@babel/parser,8.1.7,False,2,True,https://slsa.dev/provenance/v1,github.com/babel/babel,github.com/babel/babel,2026-12-11T15:04:40Z,github.com/babel/babel,2026-11-30,6.9,-1,no releases found
+npm,@babel/types,8.1.6,False,3,True,https://slsa.dev/provenance/v1,github.com/babel/babel,github.com/babel/babel,2026-12-08T18:45:41Z,github.com/babel/babel,2026-11-30,6.9,-1,no releases found
+npm,@esbuild/aix-ppc64,0.28.2,False,1,True,https://slsa.dev/provenance/v1,github.com/evanw/esbuild,github.com/evanw/esbuild,2026-08-08T19:58:20Z,github.com/evanw/esbuild,2026-11-30,3.8,-1,no releases found
+npm,@esbuild/android-arm,0.28.2,False,1,True,https://slsa.dev/provenance/v1,github.com/evanw/esbuild,github.com/evanw/esbuild,2026-08-08T19:57:26Z,github.com/evanw/esbuild,2026-11-30,3.8,-1,no releases found
+npm,@esbuild/android-arm64,0.28.2,False,1,True,https://slsa.dev/provenance/v1,github.com/evanw/esbuild,github.com/evanw/esbuild,2026-08-08T19:59:33Z,github.com/evanw/esbuild,2026-11-30,3.8,-1,no releases found
+npm,@esbuild/android-x64,0.28.2,False,1,True,https://slsa.dev/provenance/v1,github.com/evanw/esbuild,github.com/evanw/esbuild,2026-08-08T19:59:39Z,github.com/evanw/esbuild,2026-11-30,3.8,-1,no releases found
+npm,@esbuild/darwin-arm64,0.28.2,False,1,True,https://slsa.dev/provenance/v1,github.com/evanw/esbuild,github.com/evanw/esbuild,2026-08-08T19:58:43Z,github.com/evanw/esbuild,2026-11-30,3.8,-1,no releases found
+npm,@esbuild/darwin-x64,0.28.2,False,1,True,https://slsa.dev/provenance/v1,github.com/evanw/esbuild,github.com/evanw/esbuild,2026-08-08T19:57:49Z,github.com/evanw/esbuild,2026-11-30,3.8,-1,no releases found
+npm,@esbuild/freebsd-arm64,0.28.2,False,1,True,https://slsa.dev/provenance/v1,github.com/evanw/esbuild,github.com/evanw/esbuild,2026-08-08T19:58:54Z,github.com/evanw/esbuild,2026-11-30,3.8,-1,no releases found
+npm,@esbuild/freebsd-x64,0.28.2,False,1,True,https://slsa.dev/provenance/v1,github.com/evanw/esbuild,github.com/evanw/esbuild,2026-08-08T19:57:59Z,github.com/evanw/esbuild,2026-11-30,3.8,-1,no releases found
+npm,@esbuild/linux-arm,0.28.2,False,1,True,https://slsa.dev/provenance/v1,github.com/evanw/esbuild,github.com/evanw/esbuild,2026-08-08T19:59:05Z,github.com/evanw/esbuild,2026-11-30,3.8,-1,no releases found
+npm,@esbuild/linux-arm64,0.28.2,False,1,True,https://slsa.dev/provenance/v1,github.com/evanw/esbuild,github.com/evanw/esbuild,2026-08-08T19:58:09Z,github.com/evanw/esbuild,2026-11-30,3.8,-1,no releases found
+npm,@esbuild/linux-ia32,0.28.2,False,1,True,https://slsa.dev/provenance/v1,github.com/evanw/esbuild,github.com/evanw/esbuild,2026-08-08T19:59:16Z,github.com/evanw/esbuild,2026-11-30,3.8,-1,no releases found
+npm,@esbuild/linux-loong64,0.28.2,False,1,True,https://slsa.dev/provenance/v1,github.com/evanw/esbuild,github.com/evanw/esbuild,2026-08-08T19:58:20Z,github.com/evanw/esbuild,2026-11-30,3.8,-1,no releases found
+npm,@esbuild/linux-mips64el,0.28.2,False,1,True,https://slsa.dev/provenance/v1,github.com/evanw/esbuild,github.com/evanw/esbuild,2026-08-08T19:59:27Z,github.com/evanw/esbuild,2026-11-30,3.8,-1,no releases found
+npm,@esbuild/linux-ppc64,0.28.2,False,1,True,https://slsa.dev/provenance/v1,github.com/evanw/esbuild,github.com/evanw/esbuild,2026-08-08T19:58:31Z,github.com/evanw/esbuild,2026-11-30,3.8,-1,no releases found
+npm,@esbuild/linux-riscv64,0.28.2,False,1,True,https://slsa.dev/provenance/v1,github.com/evanw/esbuild,github.com/evanw/esbuild,2026-08-08T19:58:36Z,github.com/evanw/esbuild,2026-11-30,3.8,-1,no releases found
+npm,@esbuild/linux-s390x,0.28.2,False,1,True,https://slsa.dev/provenance/v1,github.com/evanw/esbuild,github.com/evanw/esbuild,2026-08-08T19:58:42Z,github.com/evanw/esbuild,2026-11-30,3.8,-1,no releases found
+npm,@esbuild/linux-x64,0.28.2,False,2,True,https://slsa.dev/provenance/v1,github.com/evanw/esbuild,github.com/evanw/esbuild,2026-08-08T19:58:48Z,github.com/evanw/esbuild,2026-11-30,3.8,-1,no releases found
+npm,@esbuild/netbsd-arm64,0.28.2,False,1,True,https://slsa.dev/provenance/v1,github.com/evanw/esbuild,github.com/evanw/esbuild,2026-08-08T19:58:52Z,github.com/evanw/esbuild,2026-11-30,3.8,-1,no releases found
+npm,@esbuild/netbsd-x64,0.28.2,False,1,True,https://slsa.dev/provenance/v1,github.com/evanw/esbuild,github.com/evanw/esbuild,2026-08-08T19:58:58Z,github.com/evanw/esbuild,2026-11-30,3.8,-1,no releases found
+npm,@esbuild/openbsd-arm64,0.28.2,False,1,True,https://slsa.dev/provenance/v1,github.com/evanw/esbuild,github.com/evanw/esbuild,2026-08-08T19:59:03Z,github.com/evanw/esbuild,2026-11-30,3.8,-1,no releases found
+npm,@esbuild/openbsd-x64,0.28.2,False,1,True,https://slsa.dev/provenance/v1,github.com/evanw/esbuild,github.com/evanw/esbuild,2026-08-08T20:00:09Z,github.com/evanw/esbuild,2026-11-30,3.8,-1,no releases found
+npm,@esbuild/openharmony-arm64,0.28.2,False,1,True,https://slsa.dev/provenance/v1,github.com/evanw/esbuild,github.com/evanw/esbuild,2026-08-08T20:03:17Z,github.com/evanw/esbuild,2026-11-30,3.8,-1,no releases found
+npm,@esbuild/sunos-x64,0.28.2,False,1,True,https://slsa.dev/provenance/v1,github.com/evanw/esbuild,github.com/evanw/esbuild,2026-08-08T19:59:20Z,github.com/evanw/esbuild,2026-11-30,3.8,-1,no releases found
+npm,@esbuild/win32-arm64,0.28.2,False,1,True,https://slsa.dev/provenance/v1,github.com/evanw/esbuild,github.com/evanw/esbuild,2026-08-08T19:59:31Z,github.com/evanw/esbuild,2026-11-30,3.8,-1,no releases found
+npm,@esbuild/win32-ia32,0.28.2,False,1,True,https://slsa.dev/provenance/v1,github.com/evanw/esbuild,github.com/evanw/esbuild,2026-08-08T20:01:38Z,github.com/evanw/esbuild,2026-11-30,3.8,-1,no releases found
+npm,@esbuild/win32-x64,0.28.2,False,1,True,https://slsa.dev/provenance/v1,github.com/evanw/esbuild,github.com/evanw/esbuild,2026-08-08T20:00:43Z,github.com/evanw/esbuild,2026-11-30,3.8,-1,no releases found
+npm,@isaacs/nonrecursive-glob-match,1.1.0,False,1,False,,,,2026-11-05T21:38:25Z,,,,,
+npm,@jest/schemas,30.5.0,False,1,False,,,github.com/jestjs/jest,2026-08-28T08:28:34Z,,,,,
+npm,@jridgewell/gen-mapping,0.4.0-beta.0,False,1,False,,,github.com/jridgewell/sourcemaps,2026-05-18T12:23:24Z,,,,,
+npm,@jridgewell/resolve-uri,3.1.3,False,2,False,,,github.com/jridgewell/resolve-uri,2026-11-13T04:00:07Z,github.com/jridgewell/resolve-uri,2026-11-02,2.8,-1,no releases found
+npm,@jridgewell/sourcemap-codec,1.6.0,False,4,False,,,github.com/jridgewell/sourcemaps,2026-08-28T01:14:47Z,,,,,
+npm,@jridgewell/trace-mapping,0.3.31,False,2,False,,,github.com/jridgewell/sourcemaps,2025-09-10T20:12:49Z,,,,,
+npm,@pnpm/exe.android-arm64,12.29.0,False,1,False,,,github.com/pnpm/pnpm,2026-12-10T00:47:53Z,github.com/pnpm/pnpm,2026-11-23,7.7,10,5 out of the last 5 releases have a total of 0 signed artifacts and 5 immutable releases.
+npm,@pnpm/exe.android-x64,12.29.0,False,1,False,,,github.com/pnpm/pnpm,2026-12-10T00:47:50Z,github.com/pnpm/pnpm,2026-11-23,7.7,10,5 out of the last 5 releases have a total of 0 signed artifacts and 5 immutable releases.
+npm,@pnpm/exe.darwin-arm64,12.29.0,False,1,True,https://slsa.dev/provenance/v1,github.com/pnpm/pnpm,github.com/pnpm/pnpm,2026-12-10T00:47:47Z,github.com/pnpm/pnpm,2026-11-23,7.7,10,5 out of the last 5 releases have a total of 0 signed artifacts and 5 immutable releases.
+npm,@pnpm/exe.darwin-x64,12.29.0,False,1,True,https://slsa.dev/provenance/v1,github.com/pnpm/pnpm,github.com/pnpm/pnpm,2026-12-10T00:47:44Z,github.com/pnpm/pnpm,2026-11-23,7.7,10,5 out of the last 5 releases have a total of 0 signed artifacts and 5 immutable releases.
+npm,@pnpm/exe.freebsd-x64,12.29.0,False,1,True,https://slsa.dev/provenance/v1,github.com/pnpm/pnpm,github.com/pnpm/pnpm,2026-12-10T00:39:01Z,github.com/pnpm/pnpm,2026-11-23,7.7,10,5 out of the last 5 releases have a total of 0 signed artifacts and 5 immutable releases.
+npm,@pnpm/exe.linux-arm64,12.29.0,False,1,True,https://slsa.dev/provenance/v1,github.com/pnpm/pnpm,github.com/pnpm/pnpm,2026-12-10T00:38:58Z,github.com/pnpm/pnpm,2026-11-23,7.7,10,5 out of the last 5 releases have a total of 0 signed artifacts and 5 immutable releases.
+npm,@pnpm/exe.linux-arm64-musl,12.29.0,False,1,True,https://slsa.dev/provenance/v1,github.com/pnpm/pnpm,github.com/pnpm/pnpm,2026-12-10T00:38:55Z,github.com/pnpm/pnpm,2026-11-23,7.7,10,5 out of the last 5 releases have a total of 0 signed artifacts and 5 immutable releases.
+npm,@pnpm/exe.linux-loong64,12.29.0,False,1,True,https://slsa.dev/provenance/v1,github.com/pnpm/pnpm,github.com/pnpm/pnpm,2026-12-10T00:38:52Z,github.com/pnpm/pnpm,2026-11-23,7.7,10,5 out of the last 5 releases have a total of 0 signed artifacts and 5 immutable releases.
+npm,@pnpm/exe.linux-ppc64,12.29.0,False,1,True,https://slsa.dev/provenance/v1,github.com/pnpm/pnpm,github.com/pnpm/pnpm,2026-12-10T00:38:49Z,github.com/pnpm/pnpm,2026-11-23,7.7,10,5 out of the last 5 releases have a total of 0 signed artifacts and 5 immutable releases.
+npm,@pnpm/exe.linux-riscv64,12.29.0,False,1,True,https://slsa.dev/provenance/v1,github.com/pnpm/pnpm,github.com/pnpm/pnpm,2026-12-10T00:38:46Z,github.com/pnpm/pnpm,2026-11-23,7.7,10,5 out of the last 5 releases have a total of 0 signed artifacts and 5 immutable releases.
+npm,@pnpm/exe.linux-s390x,12.29.0,False,1,True,https://slsa.dev/provenance/v1,github.com/pnpm/pnpm,github.com/pnpm/pnpm,2026-12-10T00:38:43Z,github.com/pnpm/pnpm,2026-11-23,7.7,10,5 out of the last 5 releases have a total of 0 signed artifacts and 5 immutable releases.
+npm,@pnpm/exe.linux-x64,12.29.0,False,1,True,https://slsa.dev/provenance/v1,github.com/pnpm/pnpm,github.com/pnpm/pnpm,2026-12-10T00:38:40Z,github.com/pnpm/pnpm,2026-11-23,7.7,10,5 out of the last 5 releases have a total of 0 signed artifacts and 5 immutable releases.
+npm,@pnpm/exe.linux-x64-musl,12.29.0,False,1,True,https://slsa.dev/provenance/v1,github.com/pnpm/pnpm,github.com/pnpm/pnpm,2026-12-10T00:38:36Z,github.com/pnpm/pnpm,2026-11-23,7.7,10,5 out of the last 5 releases have a total of 0 signed artifacts and 5 immutable releases.
+npm,@pnpm/exe.netbsd-x64,12.29.0,False,1,True,https://slsa.dev/provenance/v1,github.com/pnpm/pnpm,github.com/pnpm/pnpm,2026-12-10T00:38:33Z,github.com/pnpm/pnpm,2026-11-23,7.7,10,5 out of the last 5 releases have a total of 0 signed artifacts and 5 immutable releases.
+npm,@pnpm/exe.win32-arm64,12.29.0,False,1,True,https://slsa.dev/provenance/v1,github.com/pnpm/pnpm,github.com/pnpm/pnpm,2026-12-10T00:38:30Z,github.com/pnpm/pnpm,2026-11-23,7.7,10,5 out of the last 5 releases have a total of 0 signed artifacts and 5 immutable releases.
+npm,@pnpm/exe.win32-x64,12.29.0,False,1,True,https://slsa.dev/provenance/v1,github.com/pnpm/pnpm,github.com/pnpm/pnpm,2026-12-10T00:38:27Z,github.com/pnpm/pnpm,2026-11-23,7.7,10,5 out of the last 5 releases have a total of 0 signed artifacts and 5 immutable releases.
+npm,@sinclair/typebox,0.34.52,False,1,True,https://slsa.dev/provenance/v1,github.com/sinclairzx81/sinclair-typebox,github.com/sinclairzx81/sinclair-typebox,2026-07-11T21:08:28Z,,,,,
+npm,@types/estree,1.0.11,False,1,False,,,github.com/definitelytyped/definitelytyped,2026-11-25T04:05:12Z,,,,,
+npm,@types/jsesc,3.0.3,False,1,False,,,github.com/definitelytyped/definitelytyped,2023-11-07T08:45:20Z,,,,,
+npm,@types/node,26.6.12,False,1,False,,,github.com/definitelytyped/definitelytyped,2026-12-10T11:38:42Z,,,,,
+npm,@typescript/typescript-aix-ppc64,7.0.2,False,1,False,,,github.com/microsoft/typescript,2026-07-08T15:49:32Z,,,,,
+npm,@typescript/typescript-darwin-arm64,7.0.2,False,1,False,,,github.com/microsoft/typescript,2026-07-08T15:49:36Z,,,,,
+npm,@typescript/typescript-darwin-x64,7.0.2,False,1,False,,,github.com/microsoft/typescript,2026-07-08T15:49:40Z,,,,,
+npm,@typescript/typescript-freebsd-arm64,7.0.2,False,1,False,,,github.com/microsoft/typescript,2026-07-08T15:49:45Z,,,,,
+npm,@typescript/typescript-freebsd-x64,7.0.2,False,1,False,,,github.com/microsoft/typescript,2026-07-08T15:49:49Z,,,,,
+npm,@typescript/typescript-linux-arm,7.0.2,False,1,False,,,github.com/microsoft/typescript,2026-07-08T15:49:53Z,,,,,
+npm,@typescript/typescript-linux-arm64,7.0.2,False,1,False,,,github.com/microsoft/typescript,2026-07-08T15:49:57Z,,,,,
+npm,@typescript/typescript-linux-loong64,7.0.2,False,1,False,,,github.com/microsoft/typescript,2026-07-08T15:50:01Z,,,,,
+npm,@typescript/typescript-linux-mips64el,7.0.2,False,1,False,,,github.com/microsoft/typescript,2026-07-08T15:50:05Z,,,,,
+npm,@typescript/typescript-linux-ppc64,7.0.2,False,1,False,,,github.com/microsoft/typescript,2026-07-08T15:50:09Z,,,,,
+npm,@typescript/typescript-linux-riscv64,7.0.2,False,1,False,,,github.com/microsoft/typescript,2026-07-08T15:50:13Z,,,,,
+npm,@typescript/typescript-linux-s390x,7.0.2,False,1,False,,,github.com/microsoft/typescript,2026-07-08T15:50:17Z,,,,,
+npm,@typescript/typescript-linux-x64,7.0.2,False,1,False,,,github.com/microsoft/typescript,2026-07-08T15:50:21Z,,,,,
+npm,@typescript/typescript-netbsd-arm64,7.0.2,False,1,False,,,github.com/microsoft/typescript,2026-07-08T15:50:25Z,,,,,
+npm,@typescript/typescript-netbsd-x64,7.0.2,False,1,False,,,github.com/microsoft/typescript,2026-07-08T15:50:29Z,,,,,
+npm,@typescript/typescript-openbsd-arm64,7.0.2,False,1,False,,,github.com/microsoft/typescript,2026-07-08T15:50:33Z,,,,,
+npm,@typescript/typescript-openbsd-x64,7.0.2,False,1,False,,,github.com/microsoft/typescript,2026-07-08T15:50:37Z,,,,,
+npm,@typescript/typescript-sunos-x64,7.0.2,False,1,False,,,github.com/microsoft/typescript,2026-07-08T15:50:41Z,,,,,
+npm,@typescript/typescript-win32-arm64,7.0.2,False,1,False,,,github.com/microsoft/typescript,2026-07-08T15:50:45Z,,,,,
+npm,@typescript/typescript-win32-x64,7.0.2,False,1,False,,,github.com/microsoft/typescript,2026-07-08T15:50:50Z,,,,,
+npm,abort-controller,3.0.0,False,1,False,,,github.com/mysticatea/abort-controller,2019-03-30T09:15:32Z,github.com/mysticatea/abort-controller,2026-11-16,2.1,-1,no releases found
+npm,acorn,8.19.2,False,1,False,,,github.com/acornjs/acorn,2026-12-11T09:56:17Z,github.com/acornjs/acorn,2026-11-30,4.8,-1,no releases found
+npm,agent-base,9.0.0,False,2,True,https://slsa.dev/provenance/v1,github.com/tootallnate/proxy-agents,github.com/tootallnate/proxy-agents,2026-04-01T06:57:34Z,github.com/TooTallNate/proxy-agents,2026-11-30,3.9,-1,no releases found
+npm,ajv,8.20.0,False,1,False,,,github.com/ajv-validator/ajv,2026-04-24T15:22:16Z,github.com/ajv-validator/ajv,2026-11-30,4.8,-1,no releases found
+npm,ansi-regex,6.6.0,False,6,False,,,github.com/chalk/ansi-regex,2026-11-08T11:31:30Z,github.com/chalk/ansi-regex,2026-12-07,4.3,-1,no releases found
+npm,ansi-styles,5.2.0,False,1,False,,,github.com/chalk/ansi-styles,2021-03-31T07:15:34Z,github.com/chalk/ansi-styles,2026-12-14,3.7,-1,no releases found
+npm,ansi-styles,6.2.3,False,3,False,,,github.com/chalk/ansi-styles,2025-09-08T14:52:15Z,github.com/chalk/ansi-styles,2026-12-14,3.7,-1,no releases found
+npm,ansi-styles,7.0.0,False,1,False,,,github.com/chalk/ansi-styles,2026-07-26T14:57:36Z,github.com/chalk/ansi-styles,2026-12-14,3.7,-1,no releases found
+npm,argparse,3.0.4,False,2,False,,,github.com/nodeca/argparse,2026-10-24T07:16:22Z,github.com/nodeca/argparse,2026-11-23,5,-1,no releases found
+npm,balanced-match,4.0.4,False,3,False,,,github.com/juliangruber/balanced-match,2026-02-22T11:38:25Z,github.com/juliangruber/balanced-match,2026-11-30,5.4,-1,no releases found
+npm,balanced-match,5.0.1,False,1,True,https://slsa.dev/provenance/v1,github.com/juliangruber/balanced-match,github.com/juliangruber/balanced-match,2026-12-14T15:25:03Z,github.com/juliangruber/balanced-match,2026-11-30,5.4,-1,no releases found
+npm,base64-js,1.5.1,False,1,False,,,github.com/beatgammit/base64-js,2020-11-11T19:33:48Z,github.com/beatgammit/base64-js,2026-11-30,2.1,-1,no releases found
+npm,brace-expansion,5.1.4,False,3,False,,,github.com/juliangruber/brace-expansion,2026-12-07T07:39:04Z,github.com/juliangruber/brace-expansion,2026-11-30,7.1,-1,no releases found
+npm,buffer,6.0.3,False,1,False,,,github.com/feross/buffer,2020-11-23T02:51:27Z,github.com/feross/buffer,2026-11-30,3.7,-1,no releases found
+npm,chalk,6.0.1,False,1,False,,,github.com/chalk/chalk,2026-09-27T03:40:44Z,github.com/chalk/chalk,2026-12-14,4.1,-1,no releases found
+npm,cliui,9.0.1,False,2,False,,,github.com/yargs/cliui,2025-03-17T02:36:25Z,github.com/yargs/cliui,2026-12-07,5.1,-1,no releases found
+npm,color-convert,3.1.3,False,1,False,,,github.com/qix-/color-convert,2025-11-14T18:29:11Z,github.com/qix-/color-convert,2022-08-15,4.4,-1,no releases found
+npm,color-name,2.1.1,False,2,False,,,github.com/colorjs/color-name,2026-07-22T15:38:35Z,github.com/colorjs/color-name,2026-12-14,2.1,-1,no releases found
+npm,commander,15.1.0,False,1,False,,,github.com/tj/commander.js,2026-11-07T01:27:22Z,github.com/tj/commander.js,2026-12-07,7.8,-1,no releases found
+npm,content-type,2.1.0,False,1,False,,,github.com/jshttp/content-type,2026-08-13T20:32:58Z,github.com/jshttp/content-type,2026-11-16,7.4,-1,no releases found
+npm,content-type,3.1.1,False,1,True,https://slsa.dev/provenance/v1,github.com/jshttp/content-type,github.com/jshttp/content-type,2026-09-17T17:22:57Z,github.com/jshttp/content-type,2026-11-16,7.4,-1,no releases found
+npm,cookie,2.0.2,False,1,True,https://slsa.dev/provenance/v1,github.com/jshttp/cookie,github.com/jshttp/cookie,2026-11-05T20:48:21Z,github.com/jshttp/cookie,2026-08-25,7.9,-1,no releases found
+npm,cross-spawn,8.0.0,False,1,False,,,github.com/moxystudio/node-cross-spawn,2026-11-29T05:12:21Z,github.com/moxystudio/node-cross-spawn,2026-11-16,3.6,-1,no releases found
+npm,debug,4.4.3,False,2,False,,,github.com/debug-js/debug,2025-09-13T17:25:19Z,github.com/debug-js/debug,2026-12-07,2.8,-1,no releases found
+npm,detect-libc,2.1.2,False,1,True,https://slsa.dev/provenance/v1,github.com/lovell/detect-libc,github.com/lovell/detect-libc,2025-10-05T12:46:33Z,github.com/lovell/detect-libc,2026-11-16,3.8,-1,no releases found
+npm,emoji-regex,10.6.0,False,2,True,https://slsa.dev/provenance/v1,github.com/mathiasbynens/emoji-regex,github.com/mathiasbynens/emoji-regex,2025-10-13T08:13:51Z,github.com/mathiasbynens/emoji-regex,2026-11-30,3.7,-1,no releases found
+npm,emoji-regex,11.0.0,False,1,True,https://slsa.dev/provenance/v1,github.com/mathiasbynens/emoji-regex,github.com/mathiasbynens/emoji-regex,2026-09-15T17:11:44Z,github.com/mathiasbynens/emoji-regex,2026-11-30,3.7,-1,no releases found
+npm,entities,9.0.0,False,1,False,,,github.com/fb55/entities,2026-10-29T00:08:15Z,github.com/fb55/entities,2026-12-14,7.3,-1,no releases found
+npm,es-module-lexer,3.0.6,False,1,True,https://slsa.dev/provenance/v1,github.com/guybedford/es-module-lexer,github.com/guybedford/es-module-lexer,2026-12-14T05:22:48Z,github.com/guybedford/es-module-lexer,2026-11-30,4.8,-1,no releases found
+npm,esbuild,0.28.2,False,1,True,https://slsa.dev/provenance/v1,github.com/evanw/esbuild,github.com/evanw/esbuild,2026-08-08T20:00:55Z,github.com/evanw/esbuild,2026-11-30,3.8,-1,no releases found
+npm,escalade,3.2.0,False,1,False,,,github.com/lukeed/escalade,2024-08-29T22:59:36Z,github.com/lukeed/escalade,2026-11-30,2.9,-1,no releases found
+npm,escape-string-regexp,5.0.0,False,1,False,,,github.com/sindresorhus/escape-string-regexp,2021-04-17T15:45:50Z,github.com/sindresorhus/escape-string-regexp,2026-12-14,3.6,-1,no releases found
+npm,eslint-visitor-keys,5.0.1,False,1,True,https://slsa.dev/provenance/v1,github.com/eslint/js,github.com/eslint/js,2026-02-20T14:40:47Z,,,,,
+npm,event-target-shim,5.0.1,False,1,False,,,github.com/mysticatea/event-target-shim,2019-02-19T06:00:52Z,github.com/mysticatea/event-target-shim,2026-11-09,3,-1,no releases found
+npm,events,3.3.0,False,1,False,,,github.com/gozala/events,2021-02-27T16:51:27Z,,,,,
+npm,fast-deep-equal,3.1.3,False,1,False,,,github.com/epoberezkin/fast-deep-equal,2020-06-08T07:27:28Z,github.com/epoberezkin/fast-deep-equal,2026-11-30,2.3,-1,no releases found
+npm,fast-uri,3.1.9,False,1,True,https://slsa.dev/provenance/v1,github.com/fastify/fast-uri,github.com/fastify/fast-uri,2026-10-19T23:05:26Z,github.com/fastify/fast-uri,2026-12-13,8.1,-1,no releases found
+npm,find-up,8.0.0,False,1,False,,,github.com/sindresorhus/find-up,2025-09-16T01:13:57Z,github.com/sindresorhus/find-up,2026-11-30,3.6,-1,no releases found
+npm,function-bind,1.1.2,False,1,False,,,github.com/raynos/function-bind,2023-10-12T19:08:19Z,,,,,
+npm,get-caller-file,2.0.5,False,1,False,,,github.com/stefanpenner/get-caller-file,2019-03-09T21:48:30Z,github.com/stefanpenner/get-caller-file,2026-11-30,2.1,-1,no releases found
+npm,get-east-asian-width,1.7.0,False,5,False,,,github.com/sindresorhus/get-east-asian-width,2026-09-17T05:04:29Z,github.com/sindresorhus/get-east-asian-width,2026-12-14,4.3,-1,no releases found
+npm,glob,15.0.5,False,1,True,https://slsa.dev/provenance/v1,github.com/isaacs/node-glob,github.com/isaacs/node-glob,2026-12-14T16:33:49Z,github.com/isaacs/node-glob,2026-11-30,5.8,-1,no releases found
+npm,glob-parent,7.0.0,False,1,False,,,github.com/gulpjs/glob-parent,2026-11-17T22:13:50Z,github.com/gulpjs/glob-parent,2026-11-30,5.6,-1,no releases found
+npm,globals,17.15.0,False,1,False,,,github.com/sindresorhus/globals,2026-12-01T13:53:34Z,github.com/sindresorhus/globals,2026-12-14,4.2,-1,no releases found
+npm,has-flag,5.0.1,False,1,False,,,github.com/sindresorhus/has-flag,2021-07-19T17:30:54Z,github.com/sindresorhus/has-flag,2026-11-23,3.5,-1,no releases found
+npm,hasown,2.0.4,False,1,False,,,github.com/inspect-js/hasown,2026-05-28T18:11:39Z,github.com/inspect-js/hasown,2026-11-02,3.8,-1,no releases found
+npm,https-proxy-agent,9.1.0,False,1,True,https://slsa.dev/provenance/v1,github.com/tootallnate/proxy-agents,github.com/tootallnate/proxy-agents,2026-06-08T16:47:28Z,github.com/TooTallNate/proxy-agents,2026-11-30,3.9,-1,no releases found
+npm,iconv-lite,0.7.3,False,1,False,,,github.com/pillarjs/iconv-lite,2026-07-03T17:53:11Z,,,,,
+npm,ieee754,1.2.1,False,1,False,,,github.com/feross/ieee754,2020-10-27T23:06:07Z,github.com/feross/ieee754,2026-12-14,2.4,-1,no releases found
+npm,ignore,7.0.17,False,1,False,,,github.com/kaelzhang/node-ignore,2026-11-25T10:30:10Z,github.com/kaelzhang/node-ignore,2026-11-30,3.9,-1,no releases found
+npm,is-fullwidth-code-point,5.1.0,False,1,False,,,github.com/sindresorhus/is-fullwidth-code-point,2025-08-31T07:37:04Z,github.com/sindresorhus/is-fullwidth-code-point,2026-12-14,3.7,-1,no releases found
+npm,isarray,2.0.5,False,1,False,,,github.com/juliangruber/isarray,2019-07-08T13:21:22Z,github.com/juliangruber/isarray,2026-11-30,6.8,-1,no releases found
+npm,isexe,4.0.0,False,2,False,,,github.com/isaacs/isexe,2026-02-09T16:28:02Z,github.com/isaacs/isexe,2026-11-30,4.5,-1,no releases found
+npm,js-tokens,10.0.2,False,1,False,,,github.com/lydell/js-tokens,2026-11-26T12:49:53Z,github.com/lydell/js-tokens,2026-11-23,3.2,-1,no releases found
+npm,js-tokens,10.0.3,False,1,False,,,github.com/lydell/js-tokens,2026-12-14T18:41:00Z,github.com/lydell/js-tokens,2026-11-23,3.2,-1,no releases found
+npm,js-yaml,5.6.0,False,1,False,,,github.com/nodeca/js-yaml,2026-12-09T16:32:04Z,github.com/nodeca/js-yaml,2026-11-30,6.7,-1,no releases found
+npm,jsesc,3.1.0,False,1,False,,,github.com/mathiasbynens/jsesc,2024-12-11T08:24:34Z,github.com/mathiasbynens/jsesc,2026-11-16,2.1,-1,no releases found
+npm,json-schema-traverse,1.0.0,False,2,False,,,github.com/epoberezkin/json-schema-traverse,2020-12-13T10:56:54Z,github.com/epoberezkin/json-schema-traverse,2026-12-14,3,-1,no releases found
+npm,json5,2.2.3,False,1,False,,,github.com/json5/json5,2022-12-31T17:11:32Z,github.com/json5/json5,2026-11-30,7.6,-1,no releases found
+npm,locate-path,8.0.0,False,2,False,,,github.com/sindresorhus/locate-path,2025-09-15T23:17:38Z,github.com/sindresorhus/locate-path,2026-11-23,3.6,-1,no releases found
+npm,lru-cache,11.6.0,False,1,True,https://slsa.dev/provenance/v1,github.com/isaacs/node-lru-cache,github.com/isaacs/node-lru-cache,2026-12-10T03:51:47Z,github.com/isaacs/node-lru-cache,2026-11-16,4,-1,no releases found
+npm,magic-string,1.4.5,False,1,True,https://slsa.dev/provenance/v1,github.com/rich-harris/magic-string,github.com/rich-harris/magic-string,2026-10-27T05:36:50Z,github.com/Rich-Harris/magic-string,2026-11-30,5.6,-1,no releases found
+npm,mime-db,1.54.0,False,2,False,,,github.com/jshttp/mime-db,2025-03-18T15:06:44Z,github.com/jshttp/mime-db,2026-08-24,6.6,-1,no releases found
+npm,mime-types,3.0.2,False,1,False,,,github.com/jshttp/mime-types,2025-11-20T11:12:29Z,github.com/jshttp/mime-types,2026-12-08,6.9,-1,no releases found
+npm,minimatch,10.2.6,False,1,False,,,github.com/isaacs/minimatch,2026-07-27T19:00:09Z,github.com/isaacs/minimatch,2026-11-30,6.1,-1,no releases found
+npm,minimatch,11.0.13,False,1,True,https://slsa.dev/provenance/v1,github.com/isaacs/minimatch,github.com/isaacs/minimatch,2026-12-12T22:12:50Z,github.com/isaacs/minimatch,2026-11-30,6.1,-1,no releases found
+npm,minipass,7.1.3,False,1,False,,,github.com/isaacs/minipass,2026-02-19T00:34:33Z,github.com/isaacs/minipass,2026-11-30,3.4,-1,no releases found
+npm,ms,2.1.3,False,3,False,,,github.com/vercel/ms,2020-12-08T13:54:35Z,github.com/vercel/ms,2026-12-14,5,-1,no releases found
+npm,nanoid,3.3.20,False,1,True,https://slsa.dev/provenance/v1,github.com/ai/nanoid,github.com/ai/nanoid,2026-10-05T09:44:40Z,github.com/ai/nanoid,2026-11-30,6.4,-1,no releases found
+npm,nanoid,6.0.2,False,1,True,https://slsa.dev/provenance/v1,github.com/ai/nanoid,github.com/ai/nanoid,2026-10-05T21:23:00Z,github.com/ai/nanoid,2026-11-30,6.4,-1,no releases found
+npm,negotiator,1.1.0,False,1,False,,,github.com/jshttp/negotiator,2026-08-20T16:45:05Z,github.com/jshttp/negotiator,2026-10-20,6.9,-1,no releases found
+npm,p-limit,4.0.0,False,2,False,,,github.com/sindresorhus/p-limit,2021-08-12T23:58:23Z,github.com/sindresorhus/p-limit,2026-11-16,3.9,-1,no releases found
+npm,p-limit,7.3.3,False,2,False,,,github.com/sindresorhus/p-limit,2026-09-18T18:27:54Z,github.com/sindresorhus/p-limit,2026-11-16,3.9,-1,no releases found
+npm,p-locate,6.0.0,False,2,False,,,github.com/sindresorhus/p-locate,2021-08-25T11:56:43Z,github.com/sindresorhus/p-locate,2026-11-16,3.6,-1,no releases found
+npm,p-locate,7.0.0,False,1,False,,,github.com/sindresorhus/p-locate,2026-02-03T07:57:49Z,github.com/sindresorhus/p-locate,2026-11-16,3.6,-1,no releases found
+npm,path-key,4.0.0,False,2,False,,,github.com/sindresorhus/path-key,2021-04-09T12:04:51Z,github.com/sindresorhus/path-key,2026-11-30,3.6,-1,no releases found
+npm,path-to-regexp,9.0.1,False,1,True,https://slsa.dev/provenance/v1,github.com/pillarjs/path-to-regexp,github.com/pillarjs/path-to-regexp,2026-12-04T18:21:44Z,github.com/pillarjs/path-to-regexp,2026-08-28,7.1,-1,no releases found
+npm,picocolors,1.1.1,False,2,False,,,github.com/alexeyraspopov/picocolors,2024-10-16T18:20:03Z,github.com/alexeyraspopov/picocolors,2026-11-30,3.2,-1,no releases found
+npm,picomatch,4.0.7,False,1,False,,,github.com/micromatch/picomatch,2026-08-24T14:36:23Z,github.com/micromatch/picomatch,2026-11-30,5.9,-1,no releases found
+npm,pnpm,12.29.0,False,1,True,https://slsa.dev/provenance/v1,github.com/pnpm/pnpm,github.com/pnpm/pnpm,2026-12-10T00:47:55Z,github.com/pnpm/pnpm,2026-11-23,7.7,10,5 out of the last 5 releases have a total of 0 signed artifacts and 5 immutable releases.
+npm,postcss,8.5.35,False,1,True,https://slsa.dev/provenance/v1,github.com/postcss/postcss,github.com/postcss/postcss,2026-12-11T16:43:24Z,github.com/postcss/postcss,2026-11-30,7.6,-1,no releases found
+npm,pretty-format,30.5.1,False,1,False,,,github.com/jestjs/jest,2026-09-01T07:58:05Z,,,,,
+npm,process,0.11.10,False,1,False,,,github.com/shtylman/node-process,2017-04-26T12:34:27Z,github.com/shtylman/node-process,2026-11-30,2.1,-1,no releases found
+npm,proxy-agent-negotiate,1.1.0,False,1,True,https://slsa.dev/provenance/v1,github.com/tootallnate/proxy-agents,github.com/tootallnate/proxy-agents,2026-06-08T16:47:13Z,github.com/TooTallNate/proxy-agents,2026-11-30,3.9,-1,no releases found
+npm,punycode,2.3.1,False,1,False,,,github.com/mathiasbynens/punycode.js,2023-10-30T18:28:32Z,github.com/mathiasbynens/punycode.js,2026-11-30,3.2,-1,no releases found
+npm,react-is,18.3.1,False,1,False,,,github.com/facebook/react,2024-04-26T16:43:05Z,github.com/facebook/react,2026-12-14,7.3,-1,no releases found
+npm,react-is,19.3.1,False,2,True,https://slsa.dev/provenance/v1,github.com/react/react,github.com/react/react,2026-10-14T16:47:50Z,,,,,
+npm,readable-stream,4.8.0,False,1,False,,,github.com/nodejs/readable-stream,2026-10-08T08:21:05Z,github.com/nodejs/readable-stream,2026-11-16,5.3,-1,no releases found
+npm,require-from-string,2.0.2,False,1,False,,,github.com/floatdrop/require-from-string,2018-04-09T09:49:47Z,github.com/floatdrop/require-from-string,2026-11-30,2.3,-1,no releases found
+npm,safe-buffer,5.2.1,False,3,False,,,github.com/feross/safe-buffer,2020-05-10T16:37:30Z,github.com/feross/safe-buffer,2026-11-30,2.5,-1,no releases found
+npm,safer-buffer,2.1.2,False,1,False,,,github.com/chalker/safer-buffer,2018-04-08T10:42:42Z,,,,,
+npm,semver,7.8.6,False,1,True,https://slsa.dev/provenance/v1,github.com/npm/node-semver,github.com/npm/node-semver,2026-11-02T17:05:43Z,github.com/npm/node-semver,2026-11-23,5.6,-1,no releases found
+npm,shebang-command,2.0.0,False,2,False,,,github.com/kevva/shebang-command,2019-09-06T14:53:25Z,github.com/kevva/shebang-command,2026-11-16,3.1,-1,no releases found
+npm,shebang-regex,3.0.0,False,2,False,,,github.com/sindresorhus/shebang-regex,2019-04-27T10:46:19Z,github.com/sindresorhus/shebang-regex,2026-12-14,3.5,-1,no releases found
+npm,shebang-regex,4.0.0,False,1,False,,,github.com/sindresorhus/shebang-regex,2021-08-13T23:09:49Z,github.com/sindresorhus/shebang-regex,2026-12-14,3.5,-1,no releases found
+npm,signal-exit,4.1.0,False,1,False,,,github.com/tapjs/signal-exit,2023-07-29T05:44:56Z,github.com/tapjs/signal-exit,2026-12-14,3.4,-1,no releases found
+npm,source-map,0.8.0,False,1,False,,,github.com/mozilla/source-map,2026-07-20T05:45:25Z,github.com/mozilla/source-map,2026-11-16,4.9,-1,no releases found
+npm,source-map-js,1.3.0,False,2,False,,,github.com/7rulnik/source-map-js,2026-11-29T22:53:22Z,github.com/7rulnik/source-map-js,2026-11-30,4.8,-1,no releases found
+npm,string-width,7.2.0,False,2,False,,,github.com/sindresorhus/string-width,2024-06-30T14:48:16Z,github.com/sindresorhus/string-width,2026-10-26,3.8,-1,no releases found
+npm,string-width,8.3.0,False,2,False,,,github.com/sindresorhus/string-width,2026-09-24T14:37:52Z,github.com/sindresorhus/string-width,2026-10-26,3.8,-1,no releases found
+npm,string-width,9.0.0,False,1,False,,,github.com/sindresorhus/string-width,2026-11-11T16:32:37Z,github.com/sindresorhus/string-width,2026-10-26,3.8,-1,no releases found
+npm,string_decoder,1.4.0,False,2,False,,,github.com/nodejs/string_decoder,2026-11-26T22:46:55Z,github.com/nodejs/string_decoder,2026-11-16,3.4,-1,no releases found
+npm,strip-ansi,7.2.0,False,5,False,,,github.com/chalk/strip-ansi,2026-02-26T13:51:11Z,github.com/chalk/strip-ansi,2026-12-14,3.6,-1,no releases found
+npm,supports-color,11.0.0,False,1,False,,,github.com/chalk/supports-color,2026-07-26T15:13:36Z,github.com/chalk/supports-color,2026-11-30,3.7,-1,no releases found
+npm,tagged-tag,1.0.0,False,1,False,,,github.com/sindresorhus/tagged-tag,2025-05-12T05:23:55Z,,,,,
+npm,tr46,7.0.0,False,1,True,https://slsa.dev/provenance/v1,github.com/jsdom/tr46,github.com/jsdom/tr46,2026-10-04T08:33:21Z,github.com/jsdom/tr46,2026-11-09,5.7,-1,no releases found
+npm,tslib,2.9.1,False,1,False,,,github.com/microsoft/tslib,2026-10-30T20:20:28Z,github.com/microsoft/tslib,2022-08-15,5.5,-1,no releases found
+npm,type-fest,6.0.3,False,1,False,,,github.com/sindresorhus/type-fest,2026-11-19T07:47:40Z,github.com/sindresorhus/type-fest,2026-12-14,4.4,-1,no releases found
+npm,typescript,7.0.2,False,1,False,,,github.com/microsoft/typescript,2026-07-08T15:55:18Z,,,,,
+npm,undici,8.14.1,False,1,True,https://slsa.dev/provenance/v1,github.com/nodejs/undici,github.com/nodejs/undici,2026-12-04T12:42:33Z,github.com/nodejs/undici,2026-12-14,7.4,-1,no releases found
+npm,undici-types,8.14.1,False,1,True,https://slsa.dev/provenance/v1,github.com/nodejs/undici,github.com/nodejs/undici,2026-12-04T12:39:46Z,github.com/nodejs/undici,2026-12-14,7.4,-1,no releases found
+npm,undici-types,8.9.0,False,1,True,https://slsa.dev/provenance/v1,github.com/nodejs/undici,github.com/nodejs/undici,2026-07-24T12:32:56Z,github.com/nodejs/undici,2026-12-14,7.4,-1,no releases found
+npm,unicorn-magic,0.3.0,False,1,False,,,github.com/sindresorhus/unicorn-magic,2024-07-25T16:24:34Z,github.com/sindresorhus/unicorn-magic,2026-12-14,3.6,-1,no releases found
+npm,uuid,14.0.3,False,1,True,https://slsa.dev/provenance/v1,github.com/uuidjs/uuid,github.com/uuidjs/uuid,2026-10-10T00:30:19Z,github.com/uuidjs/uuid,2026-11-30,4.2,-1,no releases found
+npm,webidl-conversions,8.0.1,False,1,True,https://slsa.dev/provenance/v1,github.com/jsdom/webidl-conversions,github.com/jsdom/webidl-conversions,2026-01-02T12:56:45Z,github.com/jsdom/webidl-conversions,2026-11-09,5.9,-1,no releases found
+npm,whatwg-url,17.3.2,False,1,True,https://slsa.dev/provenance/v1,github.com/jsdom/whatwg-url,github.com/jsdom/whatwg-url,2026-12-13T08:35:34Z,github.com/jsdom/whatwg-url,2026-11-09,5.9,-1,no releases found
+npm,which,7.0.0,False,1,True,https://slsa.dev/provenance/v1,github.com/npm/node-which,github.com/npm/node-which,2026-05-08T18:30:58Z,github.com/npm/node-which,2026-11-23,5.5,-1,no releases found
+npm,wrap-ansi,10.0.2,False,1,False,,,github.com/chalk/wrap-ansi,2026-09-21T04:09:32Z,github.com/chalk/wrap-ansi,2026-11-30,3.8,-1,no releases found
+npm,wrap-ansi,9.0.2,False,2,False,,,github.com/chalk/wrap-ansi,2025-09-08T15:10:49Z,github.com/chalk/wrap-ansi,2026-11-30,3.8,-1,no releases found
+npm,ws,8.23.2,False,1,False,,,github.com/websockets/ws,2026-12-09T20:45:29Z,github.com/websockets/ws,2026-12-14,5.8,-1,no releases found
+npm,y18n,5.0.8,False,1,False,,,github.com/yargs/y18n,2021-04-07T18:57:33Z,github.com/yargs/y18n,2026-12-07,5.1,-1,no releases found
+npm,yallist,5.0.0,False,1,False,,,github.com/isaacs/yallist,2024-04-09T19:21:44Z,github.com/isaacs/yallist,2026-11-30,3.4,-1,no releases found
+npm,yaml,2.9.1,False,1,False,,,github.com/eemeli/yaml,2026-09-11T20:30:10Z,github.com/eemeli/yaml,2026-12-07,7.3,-1,no releases found
+npm,yargs,18.2.1,False,1,True,https://slsa.dev/provenance/v1,github.com/yargs/yargs,github.com/yargs/yargs,2026-12-08T03:10:54Z,github.com/yargs/yargs,2026-12-07,7.2,-1,no releases found
+npm,yargs-parser,22.0.0,False,2,False,,,github.com/yargs/yargs-parser,2025-05-26T20:12:00Z,github.com/yargs/yargs-parser,2026-12-07,5.6,-1,no releases found
+npm,yocto-queue,1.2.2,False,4,False,,,github.com/sindresorhus/yocto-queue,2025-11-11T06:32:08Z,github.com/sindresorhus/yocto-queue,2026-11-30,3.5,-1,no releases found
+npm,zod,4.6.7,False,1,True,https://slsa.dev/provenance/v1,github.com/colinhacks/zod,github.com/colinhacks/zod,2026-10-12T16:29:37Z,github.com/colinhacks/zod,2026-11-30,5.5,-1,no releases found
+pypi,aiobotocore,3.10.0,False,1,True,https://docs.pypi.org/attestations/publish/v1,github.com/aio-libs/aiobotocore,github.com/aio-libs/aiobotocore,2026-10-23T10:44:49Z,github.com/aio-libs/aiobotocore,2026-11-30,8.8,-1,no releases found
+pypi,aiohappyeyeballs,2.7.1,False,3,True,https://docs.pypi.org/attestations/publish/v1,github.com/aio-libs/aiohappyeyeballs,github.com/aio-libs/aiohappyeyeballs,2026-07-01T17:11:54Z,,,,,
+pypi,aiohttp,3.14.5,False,2,True,https://docs.pypi.org/attestations/publish/v1,github.com/aio-libs/aiohttp,github.com/aio-libs/aiohttp,2026-10-11T01:02:08Z,github.com/aio-libs/aiohttp,2026-11-30,6.7,8,5 out of the last 5 releases have a total of 5 signed artifacts.
+pypi,aioitertools,0.13.0,False,1,True,https://docs.pypi.org/attestations/publish/v1,github.com/omnilib/aioitertools,github.com/omnilib/aioitertools,2025-11-06T22:17:06Z,github.com/omnilib/aioitertools,2026-11-30,4.4,-1,no releases found
+pypi,aiosignal,1.4.0,False,3,True,https://docs.pypi.org/attestations/publish/v1,github.com/aio-libs/aiosignal,github.com/aio-libs/aiosignal,2025-07-03T22:54:42Z,github.com/aio-libs/aiosignal,2026-11-30,6.4,1,1 out of the last 5 releases have a total of 1 signed artifacts.
+pypi,annotated-doc,0.0.7,False,1,False,,,github.com/fastapi/annotated-doc,2026-11-18T11:06:54Z,,,,,
+pypi,annotated-types,0.8.0,False,3,False,,,github.com/annotated-types/annotated-types,2026-07-23T20:16:12Z,github.com/annotated-types/annotated-types,2026-11-30,5.2,-1,no releases found
+pypi,anyio,4.16.0,False,4,True,https://docs.pypi.org/attestations/publish/v1,github.com/agronholm/anyio,github.com/agronholm/anyio,2026-11-01T11:20:05Z,github.com/agronholm/anyio,2026-11-30,5.4,-1,no releases found
+pypi,attrs,26.1.0,False,6,True,https://docs.pypi.org/attestations/publish/v1,github.com/python-attrs/attrs,github.com/python-attrs/attrs,2026-03-19T14:22:23Z,github.com/python-attrs/attrs,2026-11-23,8.4,-1,no releases found
+pypi,boto3,1.45.0,False,1,False,,,github.com/boto/boto3,2026-12-14T20:33:52Z,github.com/boto/boto3,2026-11-30,7.4,-1,no releases found
+pypi,botocore,1.43.117,False,1,False,,,github.com/boto/botocore,2026-10-21T19:29:56Z,github.com/boto/botocore,2026-11-30,8,-1,no releases found
+pypi,botocore,1.45.0,False,1,False,,,github.com/boto/botocore,2026-12-14T20:33:43Z,github.com/boto/botocore,2026-11-30,8,-1,no releases found
+pypi,cachetools,6.2.6,False,1,False,,,github.com/tkem/cachetools,2026-01-27T20:32:58Z,github.com/tkem/cachetools,2026-12-14,6.6,-1,no releases found
+pypi,certifi,2026.11.20,False,3,True,https://docs.pypi.org/attestations/publish/v1,github.com/certifi/python-certifi,github.com/certifi/python-certifi,2026-11-20T23:37:48Z,,,,,
+pypi,cffi,2.1.1,False,3,False,,,github.com/python-cffi/cffi,2026-08-03T21:20:25Z,github.com/python-cffi/cffi,2026-11-23,5,-1,no releases found
+pypi,charset-normalizer,3.5.3,False,2,True,https://docs.pypi.org/attestations/publish/v1,github.com/jawah/charset_normalizer,github.com/jawah/charset_normalizer,2026-11-23T02:44:48Z,github.com/jawah/charset_normalizer,2026-12-08,9,10,5 out of the last 5 releases have a total of 5 signed artifacts.
+pypi,click,8.5.1,False,1,True,https://docs.pypi.org/attestations/publish/v1,github.com/pallets/click,github.com/pallets/click,2026-11-06T17:36:59Z,github.com/pallets/click,2026-11-30,7.3,0,Project has not signed or included provenance with any releases.
+pypi,cryptography,51.0.1,False,2,True,https://docs.pypi.org/attestations/publish/v1,github.com/pyca/cryptography,github.com/pyca/cryptography,2026-12-04T04:09:07Z,github.com/pyca/cryptography,2026-11-23,8.5,-1,no releases found
+pypi,fastapi,0.168.1,False,1,False,,,github.com/fastapi/fastapi,2026-12-14T18:08:46Z,,,,,
+pypi,filelock,4.6.0,False,1,True,https://docs.pypi.org/attestations/publish/v1,github.com/tox-dev/filelock,github.com/tox-dev/filelock,2026-12-14T16:40:29Z,github.com/tox-dev/filelock,2026-12-14,8.8,-1,no releases found
+pypi,frozenlist,1.8.0,False,4,True,https://docs.pypi.org/attestations/publish/v1,github.com/aio-libs/frozenlist,github.com/aio-libs/frozenlist,2025-10-06T05:37:11Z,github.com/aio-libs/frozenlist,2026-11-30,6.7,6,4 out of the last 5 releases have a total of 4 signed artifacts.
+pypi,fsspec,2026.9.0,False,1,False,,,github.com/fsspec/filesystem_spec,2026-09-18T17:50:41Z,github.com/fsspec/filesystem_spec,2026-11-30,6.8,-1,no releases found
+pypi,google-auth,3.0.0.dev0,False,1,False,,,github.com/googleapis/google-auth-library-python,2025-12-19T00:03:22Z,github.com/googleapis/google-auth-library-python,2026-11-30,7,-1,no releases found
+pypi,googleapis-common-protos,1.76.0,False,1,True,https://docs.pypi.org/attestations/publish/v1,,github.com/googleapis/google-cloud-python,2026-10-22T23:43:10Z,github.com/googleapis/google-cloud-python,2026-11-30,8.3,-1,no releases found
+pypi,greenlet,3.5.6,False,1,False,,,github.com/python-greenlet/greenlet,2026-09-14T14:36:02Z,github.com/python-greenlet/greenlet,2026-11-30,4.7,-1,no releases found
+pypi,grpcio,1.86.1,False,1,False,,,github.com/grpc/grpc,2026-12-14T19:07:02Z,github.com/grpc/grpc,2026-11-30,6.5,-1,no releases found
+pypi,grpcio-status,1.86.1,False,1,False,,,,2026-12-14T19:11:34Z,,,,,
+pypi,h11,0.16.0,False,4,False,,,github.com/python-hyper/h11,2025-04-24T03:35:24Z,github.com/python-hyper/h11,2026-11-30,4.4,-1,no releases found
+pypi,hatchling,1.33.0,False,1,True,https://docs.pypi.org/attestations/publish/v1,github.com/pypa/hatch,github.com/sponsors/ofek,2026-10-28T02:27:29Z,,,,,
+pypi,httpcore,1.0.9,False,1,False,,,github.com/encode/httpcore,2025-04-24T22:06:20Z,github.com/encode/httpcore,2026-12-14,4.7,-1,no releases found
+pypi,httpcore2,2.18.1,False,2,True,https://docs.pypi.org/attestations/publish/v1,github.com/pydantic/httpx2,github.com/pydantic/httpx2,2026-12-07T12:51:52Z,,,,,
+pypi,httpx,1.0.0.dev6,False,1,False,,,,2026-08-31T17:59:54Z,,,,,
+pypi,httpx2,2.18.1,False,1,True,https://docs.pypi.org/attestations/publish/v1,github.com/pydantic/httpx2,github.com/pydantic/httpx2,2026-12-07T12:51:53Z,,,,,
+pypi,idna,3.22.0,False,9,True,https://docs.pypi.org/attestations/publish/v1,github.com/kjd/idna,github.com/kjd/idna,2026-12-10T23:00:31Z,github.com/kjd/idna,2026-12-10,8.7,8,5 out of the last 5 releases have a total of 5 signed artifacts.
+pypi,importlib-metadata,10.2.0,False,1,False,,,github.com/python/importlib_metadata,2026-11-09T19:09:09Z,github.com/python/importlib_metadata,2026-11-16,5.5,-1,no releases found
+pypi,iniconfig,2.3.1,False,2,True,https://docs.pypi.org/attestations/publish/v1,github.com/pytest-dev/iniconfig,github.com/pytest-dev/iniconfig,2026-10-06T22:48:36Z,,,,,
+pypi,jinja2,3.1.6,False,1,True,https://docs.pypi.org/attestations/publish/v1,github.com/pallets/jinja,github.com/pallets/jinja,2025-03-05T20:05:00Z,github.com/pallets/jinja,2026-11-30,5.9,10,4 out of the last 4 releases have a total of 4 signed artifacts.
+pypi,jiter,0.19.0,False,1,True,https://docs.pypi.org/attestations/publish/v1,github.com/pydantic/jiter,github.com/pydantic/jiter,2026-11-06T15:02:15Z,,,,,
+pypi,jmespath,1.1.0,False,2,False,,,github.com/jmespath/jmespath.py,2026-01-22T16:35:24Z,github.com/jmespath/jmespath.py,2026-11-30,5.7,-1,no releases found
+pypi,jsonschema,4.26.0,False,1,True,https://docs.pypi.org/attestations/publish/v1,github.com/python-jsonschema/jsonschema,github.com/python-jsonschema/jsonschema,2026-01-07T13:41:05Z,github.com/python-jsonschema/jsonschema,2026-11-23,7.7,0,Project has not signed or included provenance with any releases.
+pypi,jsonschema-specifications,2025.9.1,False,2,True,https://docs.pypi.org/attestations/publish/v1,github.com/python-jsonschema/jsonschema-specifications,github.com/python-jsonschema/jsonschema-specifications,2025-09-08T01:34:57Z,github.com/python-jsonschema/jsonschema-specifications,2026-11-23,4.9,0,Project has not signed or included provenance with any releases.
+pypi,lazy-importer,0.1.0,False,1,True,https://docs.pypi.org/attestations/publish/v1,github.com/pganssle/lazy_importer,,2026-10-20T00:36:57Z,,,,,
+pypi,lxml,6.2.1,False,1,False,,,github.com/lxml/lxml,2026-11-29T18:07:36Z,github.com/lxml/lxml,2026-11-23,5.7,0,Project has not signed or included provenance with any releases.
+pypi,markdown-it-py,4.3.0,False,2,True,https://docs.pypi.org/attestations/publish/v1,github.com/executablebooks/markdown-it-py,github.com/executablebooks/markdown-it-py,2026-11-10T16:18:28Z,github.com/executablebooks/markdown-it-py,2026-12-14,6.7,-1,no releases found
+pypi,markupsafe,3.0.4,False,2,True,https://docs.pypi.org/attestations/publish/v1,github.com/pallets/markupsafe,github.com/pallets/markupsafe,2026-10-02T23:05:41Z,github.com/pallets/markupsafe,2026-11-30,7.3,6,3 out of the last 5 releases have a total of 3 signed artifacts.
+pypi,mdurl,0.1.2,False,3,False,,,github.com/executablebooks/mdurl,2022-08-14T12:40:09Z,github.com/executablebooks/mdurl,2026-12-14,3.4,-1,no releases found
+pypi,multidict,7.2.1,False,4,True,https://docs.pypi.org/attestations/publish/v1,github.com/aio-libs/multidict,github.com/aio-libs/multidict,2026-10-24T20:40:32Z,github.com/aio-libs/multidict,2026-11-30,6.6,8,5 out of the last 5 releases have a total of 5 signed artifacts.
+pypi,numpy,2.5.5,False,3,True,https://docs.pypi.org/attestations/publish/v1,github.com/numpy/numpy-release,github.com/numpy/numpy,2026-11-15T21:31:08Z,github.com/numpy/numpy,2026-12-14,8.8,10,4 out of the last 4 releases have a total of 0 signed artifacts and 4 immutable releases.
+pypi,openai,3.69.1,False,1,True,https://docs.pypi.org/attestations/publish/v1,github.com/openai/openai-python,github.com/openai/openai-python,2026-12-14T22:08:45Z,github.com/openai/openai-python,2026-11-23,7.9,-1,no releases found
+pypi,opentelemetry-api,1.46.1,False,1,False,,,github.com/open-telemetry/opentelemetry-python,2026-12-04T21:25:41Z,github.com/open-telemetry/opentelemetry-python,2026-12-14,8,-1,no releases found
+pypi,packaging,26.4.0,False,3,True,https://docs.pypi.org/attestations/publish/v1,github.com/pypa/packaging,github.com/pypa/packaging,2026-11-23T21:44:09Z,github.com/pypa/packaging,2026-11-09,8.8,-1,no releases found
+pypi,pandas,3.1.2,False,1,True,https://docs.pypi.org/attestations/publish/v1,github.com/pandas-dev/pandas,github.com/pandas-dev/pandas,2026-11-30T17:13:53Z,github.com/pandas-dev/pandas,2026-12-14,7.8,0,Project has not signed or included provenance with any releases.
+pypi,pathspec,1.1.1,False,2,True,https://docs.pypi.org/attestations/publish/v1,github.com/cpburnz/python-pathspec,github.com/cpburnz/python-pathspec,2026-04-27T01:46:07Z,,,,,
+pypi,pillow,13.0.0,False,1,True,https://docs.pypi.org/attestations/publish/v1,github.com/python-pillow/pillow,github.com/python-pillow/pillow,2026-10-16T22:16:39Z,github.com/python-pillow/Pillow,2026-11-30,6.9,0,Project has not signed or included provenance with any releases.
+pypi,pip,26.3.1,False,1,True,https://docs.pypi.org/attestations/publish/v1,github.com/pypa/pip,github.com/pypa/pip,2026-12-10T06:47:33Z,github.com/pypa/pip,2026-11-30,6.3,-1,no releases found
+pypi,platformdirs,4.15.0,False,1,True,https://docs.pypi.org/attestations/publish/v1,github.com/tox-dev/platformdirs,github.com/tox-dev/platformdirs,2026-12-14T15:33:55Z,github.com/tox-dev/platformdirs,2026-12-14,8.3,-1,no releases found
+pypi,pluggy,1.7.0,False,3,True,https://docs.pypi.org/attestations/publish/v1,github.com/pytest-dev/pluggy,github.com/pytest-dev/pluggy,2026-10-15T09:50:56Z,github.com/pytest-dev/pluggy,2026-11-30,7.4,-1,no releases found
+pypi,propcache,0.5.4,False,4,True,https://docs.pypi.org/attestations/publish/v1,github.com/aio-libs/propcache,github.com/aio-libs/propcache,2026-09-16T00:15:24Z,,,,,
+pypi,protobuf,7.37.0,False,2,False,,,,2026-12-09T16:24:05Z,,,,,
+pypi,psutil,7.2.2,False,1,False,,,github.com/giampaolo/psutil,2026-01-28T18:15:25Z,github.com/giampaolo/psutil,2026-11-30,5.2,-1,no releases found
+pypi,pyarrow,26.0.1,False,1,False,,,github.com/apache/arrow,2026-11-03T10:51:20Z,github.com/apache/arrow,2026-11-30,7,10,5 out of the last 5 releases have a total of 5 signed artifacts and 5 immutable releases.
+pypi,pyasn1,0.6.5,False,3,False,,,github.com/pyasn1/pyasn1,2026-10-27T06:32:48Z,github.com/pyasn1/pyasn1,2026-11-23,5.9,0,Project has not signed or included provenance with any releases.
+pypi,pyasn1-modules,0.4.2,False,2,False,,,github.com/pyasn1/pyasn1-modules,2025-03-28T02:41:19Z,,,,,
+pypi,pycparser,3.12.0,False,4,False,,,github.com/eliben/pycparser,2026-10-22T13:40:02Z,github.com/eliben/pycparser,2026-11-30,6.2,-1,no releases found
+pypi,pydantic,2.14.4,False,2,True,https://docs.pypi.org/attestations/publish/v1,github.com/pydantic/pydantic,github.com/pydantic/pydantic,2026-11-19T12:57:37Z,github.com/pydantic/pydantic,2026-11-30,6.8,-1,no releases found
+pypi,pydantic-core,2.50.5,False,3,False,,,github.com/pydantic/pydantic,2026-11-19T12:54:58Z,github.com/pydantic/pydantic,2026-11-30,6.8,-1,no releases found
+pypi,pydantic-settings,2.16.4,False,1,True,https://docs.pypi.org/attestations/publish/v1,github.com/pydantic/pydantic-settings,github.com/pydantic/pydantic-settings,2026-12-03T10:48:59Z,,,,,
+pypi,pygments,2.21.0,False,3,False,,,github.com/pygments/pygments,2026-08-17T08:02:44Z,github.com/pygments/pygments,2026-11-30,5.2,-1,no releases found
+pypi,pyjwt,2.15.1,False,1,True,https://docs.pypi.org/attestations/publish/v1,github.com/jpadilla/pyjwt,github.com/jpadilla/pyjwt,2026-09-28T18:40:41Z,github.com/jpadilla/pyjwt,2026-11-30,8,-1,no releases found
+pypi,pyparsing,3.3.3,False,1,False,,,github.com/pyparsing/pyparsing,2026-09-20T20:59:04Z,github.com/pyparsing/pyparsing,2026-11-30,5.5,0,Project has not signed or included provenance with any releases.
+pypi,pytest,9.2.0,False,1,True,https://docs.pypi.org/attestations/publish/v1,github.com/pytest-dev/pytest,github.com/pytest-dev/pytest,2026-10-27T21:30:19Z,github.com/pytest-dev/pytest,2026-11-30,7.9,10,5 out of the last 5 releases have a total of 0 signed artifacts and 5 immutable releases.
+pypi,python-dateutil,2.9.0.post0,False,1,False,,,github.com/dateutil/dateutil,2024-03-01T18:36:18Z,github.com/dateutil/dateutil,2026-12-07,6.6,0,Project has not signed or included provenance with any releases.
+pypi,python-dateutil,4.0.0,False,2,True,https://docs.pypi.org/attestations/publish/v1,github.com/dateutil/dateutil,github.com/dateutil/dateutil,2026-11-01T07:02:40Z,github.com/dateutil/dateutil,2026-12-07,6.6,0,Project has not signed or included provenance with any releases.
+pypi,python-dotenv,1.2.4,False,2,True,https://docs.pypi.org/attestations/publish/v1,github.com/theskumar/python-dotenv,github.com/theskumar/python-dotenv,2026-10-01T05:36:08Z,github.com/theskumar/python-dotenv,2026-11-30,6.5,-1,no releases found
+pypi,python-multipart,0.0.34,False,1,True,https://docs.pypi.org/attestations/publish/v1,github.com/kludex/python-multipart,github.com/kludex/python-multipart,2026-11-16T10:40:37Z,,,,,
+pypi,pytz,2026.6.0,False,1,True,https://docs.pypi.org/attestations/publish/v1,github.com/stub42/pytz,github.com/stub42/pytz,2026-10-29T09:05:45Z,github.com/stub42/pytz,2026-11-23,5.1,0,Project has not signed or included provenance with any releases.
+pypi,pyyaml,6.0.4,False,1,False,,,github.com/yaml/pyyaml,2026-11-20T23:36:29Z,github.com/yaml/pyyaml,2026-11-16,5.1,-1,no releases found
+pypi,referencing,0.37.0,False,3,True,https://docs.pypi.org/attestations/publish/v1,github.com/python-jsonschema/referencing,github.com/python-jsonschema/referencing,2025-10-13T15:30:47Z,github.com/python-jsonschema/referencing,2026-11-23,7.4,0,Project has not signed or included provenance with any releases.
+pypi,regex,2026.12.10,False,1,False,,,github.com/mrabarnett/mrab-regex,2026-12-10T19:43:59Z,github.com/mrabarnett/mrab-regex,2026-11-16,4.9,-1,no releases found
+pypi,requests,2.34.2,False,1,True,https://docs.pypi.org/attestations/publish/v1,github.com/psf/requests,github.com/psf/requests,2026-05-14T19:25:26Z,github.com/psf/requests,2026-11-30,7.7,0,Project has not signed or included provenance with any releases.
+pypi,rich,15.0.0,False,1,False,,,github.com/textualize/rich,2026-04-12T08:24:02Z,,,,,
+pypi,rpds-py,2026.9.1,False,4,True,https://docs.pypi.org/attestations/publish/v1,github.com/crate-py/rpds,github.com/sponsors/julian,2026-10-04T16:30:10Z,,,,,
+pypi,ruff,0.17.7,False,1,False,,,github.com/astral-sh/ruff,2026-12-10T16:21:55Z,,,,,
+pypi,s3transfer,0.19.4,False,1,False,,,github.com/boto/s3transfer,2026-12-14T20:33:50Z,github.com/boto/s3transfer,2026-11-30,7.8,-1,no releases found
+pypi,scipy,1.18.1,False,1,True,https://docs.pypi.org/attestations/publish/v1,github.com/scipy/scipy-release,github.com/scipy/scipy,2026-08-21T23:25:53Z,github.com/scipy/scipy,2026-11-30,7,10,5 out of the last 5 releases have a total of 0 signed artifacts and 5 immutable releases.
+pypi,setuptools,84.2.1,False,1,False,,,github.com/pypa/setuptools,2026-10-20T19:01:35Z,github.com/pypa/setuptools,2026-11-16,4.7,-1,no releases found
+pypi,six,1.17.0,False,2,False,,,github.com/benjaminp/six,2024-12-04T17:35:26Z,github.com/benjaminp/six,2026-11-30,3.7,-1,no releases found
+pypi,sniffio,1.3.1,False,1,False,,,github.com/python-trio/sniffio,2024-02-25T23:20:01Z,github.com/python-trio/sniffio,2026-11-09,4,-1,no releases found
+pypi,sqlalchemy,2.1.10,False,1,True,https://docs.pypi.org/attestations/publish/v1,github.com/sqlalchemy/sqlalchemy,github.com/sqlalchemy/sqlalchemy,2026-12-04T22:21:59Z,github.com/sqlalchemy/sqlalchemy,2026-12-14,5.2,0,Project has not signed or included provenance with any releases.
+pypi,starlette,1.10.0,False,1,True,https://docs.pypi.org/attestations/publish/v1,github.com/kludex/starlette,github.com/kludex/starlette,2026-10-24T15:04:10Z,,,,,
+pypi,tenacity,9.2.1,False,1,True,https://docs.pypi.org/attestations/publish/v1,github.com/jd/tenacity,github.com/jd/tenacity,2026-10-07T12:13:00Z,github.com/jd/tenacity,2026-11-09,6.3,-1,no releases found
+pypi,tomlkit,0.15.3,False,2,False,,,github.com/python-poetry/tomlkit,2026-11-24T07:21:11Z,,,,,
+pypi,tqdm,4.70.1,False,1,True,https://docs.pypi.org/attestations/publish/v1,github.com/tqdm/tqdm,github.com/tqdm/tqdm,2026-09-11T07:25:14Z,github.com/tqdm/tqdm,2026-12-07,5.9,8,5 out of the last 5 releases have a total of 5 signed artifacts.
+pypi,trove-classifiers,2026.9.21.13,False,2,True,https://docs.pypi.org/attestations/publish/v1,github.com/pypa/trove-classifiers,github.com/pypa/trove-classifiers,2026-09-21T13:29:06Z,github.com/pypa/trove-classifiers,2026-11-30,4.6,-1,no releases found
+pypi,truststore,0.10.5,False,4,True,https://docs.pypi.org/attestations/publish/v1,github.com/sethmlarson/truststore,github.com/sethmlarson/truststore,2026-10-12T22:27:30Z,github.com/sethmlarson/truststore,2026-11-16,7.4,-1,no releases found
+pypi,typing-extensions,4.16.0,False,12,True,https://docs.pypi.org/attestations/publish/v1,github.com/python/typing_extensions,github.com/python/typing_extensions,2026-07-02T08:40:04Z,github.com/python/typing_extensions,2026-11-23,8.7,-1,no releases found
+pypi,typing-inspection,0.4.5,False,3,True,https://docs.pypi.org/attestations/publish/v1,github.com/pydantic/typing-inspection,github.com/pydantic/typing-inspection,2026-11-04T14:13:22Z,,,,,
+pypi,tzdata,2026.6.0,False,3,True,https://docs.pypi.org/attestations/publish/v1,github.com/python/tzdata,github.com/python/tzdata,2026-10-28T09:57:07Z,github.com/python/tzdata,2026-11-23,6.9,-1,no releases found
+pypi,urllib3,2.8.0,False,3,True,https://docs.pypi.org/attestations/publish/v1,github.com/urllib3/urllib3,github.com/urllib3/urllib3,2026-09-15T19:29:34Z,github.com/urllib3/urllib3,2026-12-14,8.7,2,1 out of the last 5 releases have a total of 0 signed artifacts and 1 immutable releases.
+pypi,uvicorn,0.57.0,False,1,True,https://docs.pypi.org/attestations/publish/v1,github.com/kludex/uvicorn,github.com/kludex/uvicorn,2026-12-14T12:57:27Z,,,,,
+pypi,watchfiles,1.3.0,False,1,False,,,github.com/samuelcolvin/watchfiles,2026-09-21T09:08:23Z,github.com/samuelcolvin/watchfiles,2026-11-16,6.1,-1,no releases found
+pypi,websockets,17.4.0,False,1,True,https://docs.pypi.org/attestations/publish/v1,github.com/python-websockets/websockets,github.com/python-websockets/websockets,2026-10-30T15:08:18Z,github.com/python-websockets/websockets,2026-11-16,5.5,-1,no releases found
+pypi,wrapt,2.5.2,False,1,True,https://docs.pypi.org/attestations/publish/v1,github.com/grahamdumpleton/wrapt,github.com/grahamdumpleton/wrapt,2026-10-29T23:05:20Z,github.com/GrahamDumpleton/wrapt,2026-12-14,3.8,0,Project has not signed or included provenance with any releases.
+pypi,wrapt,2.6.0.dev1,False,1,True,https://docs.pypi.org/attestations/publish/v1,github.com/grahamdumpleton/wrapt,github.com/grahamdumpleton/wrapt,2026-10-30T01:36:50Z,github.com/GrahamDumpleton/wrapt,2026-12-14,3.8,0,Project has not signed or included provenance with any releases.
+pypi,yarl,1.25.1,False,3,True,https://docs.pypi.org/attestations/publish/v1,github.com/aio-libs/yarl,github.com/aio-libs/yarl,2026-09-15T19:32:31Z,github.com/aio-libs/yarl,2026-11-30,6.8,4,3 out of the last 5 releases have a total of 3 signed artifacts.
+pypi,zipp,4.1.2,False,2,False,,,github.com/jaraco/zipp,2026-10-21T18:57:03Z,github.com/jaraco/zipp,2026-11-16,5.7,-1,no releases found

@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/systems/npm/packages/json5/versions/2.2.3:dependencies", "status": 200, "fetched": "2026-12-14T23:23:41Z", "body": {"nodes": [{"versionKey": {"system": "NPM", "name": "json5", "version": "2.2.3"}, "bundled": false, "relation": "SELF", "errors": []}], "edges": [], "error": ""}}

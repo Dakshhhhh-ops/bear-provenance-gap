@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/systems/npm/packages/nanoid/versions/6.0.2:dependencies", "status": 200, "fetched": "2026-12-14T23:23:38Z", "body": {"nodes": [{"versionKey": {"system": "NPM", "name": "nanoid", "version": "6.0.2"}, "bundled": false, "relation": "SELF", "errors": []}], "edges": [], "error": ""}}

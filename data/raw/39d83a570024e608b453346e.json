@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/systems/pypi/packages/fsspec/versions/2026.9.0:dependencies", "status": 200, "fetched": "2026-12-14T23:23:47Z", "body": {"nodes": [{"versionKey": {"system": "PYPI", "name": "fsspec", "version": "2026.9.0"}, "bundled": false, "relation": "SELF", "errors": []}], "edges": [], "error": ""}}

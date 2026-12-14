@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/systems/npm/packages/picomatch/versions/4.0.7:dependencies", "status": 200, "fetched": "2026-12-14T23:23:33Z", "body": {"nodes": [{"versionKey": {"system": "NPM", "name": "picomatch", "version": "4.0.7"}, "bundled": false, "relation": "SELF", "errors": []}], "edges": [], "error": ""}}

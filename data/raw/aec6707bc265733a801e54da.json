@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/systems/npm/packages/yargs-parser/versions/22.0.0:dependencies", "status": 200, "fetched": "2026-12-14T23:23:39Z", "body": {"nodes": [{"versionKey": {"system": "NPM", "name": "yargs-parser", "version": "22.0.0"}, "bundled": false, "relation": "SELF", "errors": []}], "edges": [], "error": ""}}

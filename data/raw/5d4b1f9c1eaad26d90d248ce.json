@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/systems/pypi/packages/pytz/versions/2026.6.0:dependencies", "status": 200, "fetched": "2026-12-14T23:23:48Z", "body": {"nodes": [{"versionKey": {"system": "PYPI", "name": "pytz", "version": "2026.6.0"}, "bundled": false, "relation": "SELF", "errors": []}], "edges": [], "error": ""}}

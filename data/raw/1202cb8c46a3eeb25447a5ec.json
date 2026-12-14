@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/systems/npm/packages/detect-libc/versions/2.1.2:dependencies", "status": 200, "fetched": "2026-12-14T23:23:41Z", "body": {"nodes": [{"versionKey": {"system": "NPM", "name": "detect-libc", "version": "2.1.2"}, "bundled": false, "relation": "SELF", "errors": []}], "edges": [], "error": ""}}

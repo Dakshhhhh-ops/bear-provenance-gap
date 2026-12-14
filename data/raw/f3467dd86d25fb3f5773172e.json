@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/systems/npm/packages/argparse/versions/3.0.4:dependencies", "status": 200, "fetched": "2026-12-14T23:23:40Z", "body": {"nodes": [{"versionKey": {"system": "NPM", "name": "argparse", "version": "3.0.4"}, "bundled": false, "relation": "SELF", "errors": []}], "edges": [], "error": ""}}

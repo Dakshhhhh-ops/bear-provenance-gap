@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/systems/npm/packages/isarray/versions/2.0.5:dependencies", "status": 200, "fetched": "2026-12-14T23:23:39Z", "body": {"nodes": [{"versionKey": {"system": "NPM", "name": "isarray", "version": "2.0.5"}, "bundled": false, "relation": "SELF", "errors": []}], "edges": [], "error": ""}}

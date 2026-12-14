@@ -10,6 +10,24 @@ attached to GitHub releases. So when a study of dependency trees counts how ofte
 `Signed-Releases` "fails", how much of that is a real missing control, and how much is the
 check looking in a place where npm and PyPI packages don't put their signatures?
 
+**Update, 15 Dec: a larger sample with a fixed rule.** The first run used 21 hand-picked
+roots. `scale.py` reruns the same check on the **100 most downloaded npm packages and the
+100 most downloaded PyPI packages** plus their trees, and adds 95% intervals. The gap holds:
+
+| | pilot (21 roots) | top 100 + 100 |
+|---|---|---|
+| unique package versions | 648 | 311 |
+| with verified registry provenance | 190 (29%, CI 20-46%) | 145 (47%, CI 38-55%) |
+| attested, scored by Scorecard, but no `Signed-Releases` credit | **88 of 99 (89%, CI 75-96%)** | **97 of 126 (77%, CI 63-89%)** |
+| attested repos with no credit | 47 of 58 (81%, CI 69-93%) | 59 of 74 (80%, CI 73-83%) |
+| roots that are, or depend on, such a version | 16 of 21 | 82 of 200 (41%, CI 34-48%) |
+
+And a probe is cheap: one deps.dev `GetProjectPackageVersions` call per repo (the lookup
+[ossf/scorecard#3038](https://github.com/ossf/scorecard/issues/3038) was waiting for)
+finds the verified attestation for **54 of the 59** uncredited repos. See
+[Scaled sample](#scaled-sample-top-100-per-ecosystem). For your own SBOM, see
+[enrich.py](#enrichpy-add-provenance-to-a-syft-sbom).
+
 This matters for two of the study's three questions:
 
 - **Q1 (which checks fail most often):** `Signed-Releases` shows up as a top failing or
@@ -44,6 +62,8 @@ published numbers replay offline.
 ```
 python study.py            # uses the cache, fetches anything missing (~1 minute cold)
 python study.py --offline  # replay from data/raw only
+python scale.py --offline  # top-100 sample + intervals for both samples
+python enrich.py examples/warehouse.syft.cdx.json out.csv --offline
 ```
 
 Python 3.9+ (tested on 3.14, Windows 11). `study.py` runs an assert-based self-check on
@@ -97,6 +117,86 @@ in the release repo. `next@16.5.1` has no `SOURCE_REPO` link in deps.dev at all,
 attestation names `vercel/next.js`, so attestations can also fill missing package-to-repo
 links with a verified one.
 
+## Scaled sample: top 100 per ecosystem
+
+`scale.py` reuses every function in `study.py`; only the roots and two counting rules
+change.
+
+- **Roots.** The 100 most downloaded npm packages (ecosyste.ms, last month, fetched
+  2026-12-15) and the 100 most downloaded PyPI packages (hugovk/top-pypi-packages, 30 days,
+  list dated 2026-12-01). Both lists are frozen in `data/roots_top.json`, so the sample
+  does not move when the lists do.
+- **Roots are counted.** The most downloaded packages are mostly small libraries that
+  everything else depends on (`semver`, `debug`, `urllib3`, `certifi`), so they are the
+  inherited packages. Every unique version in the 200 trees counts, roots included. This is
+  why the sample has fewer versions (311) than the pilot (648): the trees are small.
+- **15 roots had no deps.dev graph** (fresh releases such as `boto3@1.45.0`,
+  `glob@15.0.5`). They are kept as one-node trees instead of dropped.
+- **Intervals.** Root-cluster bootstrap: resample the 200 (or 21) roots with replacement,
+  take the union of their trees, recompute each ratio; 2,000 draws, 95% percentile
+  interval, fixed seed. Versions shared by many trees are not independent, so this is
+  more honest than a per-version binomial interval. It is a pilot method; I'd want to
+  check it with the mentors before using it in a report.
+
+Results (`results/top100/summary.json`, `results/intervals_pilot.json`):
+
+- 145 of 311 versions (47%) carry verified registry provenance (npm 81 of 205, PyPI 64 of
+  106).
+- Of the 126 attested versions with a Scorecard result, **97 get no credit**: 85 are `-1`
+  ("no releases found"), 12 are `0`. Examples among the top packages themselves:
+  `requests`, `click`, `pandas` and `pytz` score `0`; `pip`, `packaging`, `cryptography`,
+  `attrs`, `minimatch`, `lru-cache`, `postcss` and the `@babel/*` parser packages are `-1`.
+- Across all 248 scored versions, `Signed-Releases` is `-1` for 200, `0` for 16, `1-7` for
+  5 and `8-10` for 27. Counting verified registry provenance would cut "not credited"
+  from 216 versions to 119, and from 163 repos to 109.
+- 41 attested versions sit in repos with an overall Scorecard score below 5.
+- The uncredited repos that the most roots inherit: `evanw/esbuild` (28 roots, mostly via
+  its per-platform packages), `babel/babel` (16), `python/typing_extensions` (12),
+  `python-attrs/attrs` (6).
+
+**Would a Scorecard probe find this from the repo side?** Scorecard starts from a repo,
+not a package. deps.dev v3 now has `GET /v3/projects/{repo}:packageversions`, which lists
+package versions linked to the repo, each with `attestations[].verified`. For the 59
+uncredited repos, one call per repo returned a verified attestation for **54**. The 5
+misses (`googleapis/google-cloud-python`, `openai/openai-python`, `pandas-dev/pandas`,
+`pydantic/pydantic`, `python-pillow/Pillow`) all hit the endpoint's 1,500-version limit,
+which 28 of the 59 responses reached; the list is filled with Go pseudo-versions first.
+
+**Wrong repo links, fixed by attestations.** For `hatchling` and `rpds-py`, deps.dev's
+`SOURCE_REPO` link is a GitHub Sponsors page (`github.com/sponsors/ofek`,
+`github.com/sponsors/julian`), so any pipeline that joins on it scores the wrong "repo".
+The attestations name `pypa/hatch` and `crate-py/rpds`. `numpy` and `scipy` show the
+separate-release-repo pattern again.
+
+## enrich.py: add provenance to a Syft SBOM
+
+Most BEAR pilots build SBOMs with Syft and load them into GUAC. `enrich.py` takes a
+CycloneDX JSON SBOM (or a file of purls) and adds, for each npm and PyPI component: whether
+that exact version has a verified registry attestation, the repo the attestation names,
+the repo the metadata claims, and Scorecard's `Signed-Releases` for that repo. It writes a
+CSV, and with `--sbom-out` the same SBOM with `bear-provenance-gap:*` component properties
+added, so the signal travels with the SBOM into GUAC or anything else that keeps
+properties. Same cache, standard library only.
+
+```
+syft scan dir:. -o cyclonedx-json=sbom.cdx.json
+python enrich.py sbom.cdx.json enriched.csv --sbom-out sbom.enriched.cdx.json
+```
+
+Tested on two real lockfiles, scanned with Syft 1.57.2 on Windows without Docker
+(`examples/`):
+
+| SBOM (Syft, CycloneDX 1.7) | components | verified provenance | attested + scored | no `Signed-Releases` credit |
+|---|---|---|---|---|
+| `sigstore/sigstore-js` `package-lock.json` @ `399db8c` | 244 | 75 | 67 | **66** |
+| `pypi/warehouse` `requirements/main.txt` @ `cdf1d77` | 183 | 90 | 67 | **58** |
+
+The Sigstore JavaScript client's own dependency tree: 66 of 67 attested, scored
+dependencies get no `Signed-Releases` credit. In PyPI's own (warehouse) tree, 90 of 182
+dependencies carry verified PEP 740 attestations. Of the 20 sigstore-js components not
+checked, 19 are the monorepo's own workspace packages (no pinned registry version) and one
+is the scanned directory itself.
+
 ## What this does and does not show
 
 - It shows that, for npm and PyPI, a low or `-1` `Signed-Releases` result often does not
@@ -109,8 +209,10 @@ links with a verified one.
 
 ## Limitations
 
-- **Small convenience sample.** 21 popular roots; dependency versions are counted once
-  even when many roots share them. Not a random sample of either ecosystem.
+- **Samples.** The pilot is 21 hand-picked roots. The scaled sample has a fixed rule (top
+  100 by downloads per ecosystem) but is still the popular end of each registry, not a
+  random sample. Less popular packages may adopt provenance at a different rate; I have
+  not measured that. Versions are counted once even when many roots share them.
 - **Platform binaries inflate npm counts.** deps.dev resolves all optional dependencies,
   so per-platform packages (`@img/sharp-*`, `@unrs/resolver-binding-*`, `@next/swc-*` and
   similar, 37 rows) are counted separately. The repo-level numbers are less affected.

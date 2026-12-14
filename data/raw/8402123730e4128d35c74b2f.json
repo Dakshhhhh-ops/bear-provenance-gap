@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/systems/npm/packages/path-to-regexp/versions/9.0.1:dependencies", "status": 200, "fetched": "2026-12-14T23:23:41Z", "body": {"nodes": [{"versionKey": {"system": "NPM", "name": "path-to-regexp", "version": "9.0.1"}, "bundled": false, "relation": "SELF", "errors": []}], "edges": [], "error": ""}}

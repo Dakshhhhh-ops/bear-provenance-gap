@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/systems/npm/packages/undici/versions/8.14.1:dependencies", "status": 200, "fetched": "2026-12-14T23:23:40Z", "body": {"nodes": [{"versionKey": {"system": "NPM", "name": "undici", "version": "8.14.1"}, "bundled": false, "relation": "SELF", "errors": []}], "edges": [], "error": ""}}

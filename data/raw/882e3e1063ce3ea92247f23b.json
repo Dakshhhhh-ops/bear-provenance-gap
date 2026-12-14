@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/systems/pypi/packages/pip/versions/26.3.1:dependencies", "status": 200, "fetched": "2026-12-14T23:23:46Z", "body": {"nodes": [{"versionKey": {"system": "PYPI", "name": "pip", "version": "26.3.1"}, "bundled": false, "relation": "SELF", "errors": []}], "edges": [], "error": ""}}

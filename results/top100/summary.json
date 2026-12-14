@@ -1,0 +1,184 @@
+{
+  "dependency_nodes": 311,
+  "with_verified_attestation": 145,
+  "with_scorecard": 248,
+  "attested_with_scorecard": 126,
+  "attested_but_signed_releases_le_0": 97,
+  "signed_releases_le_0_of_scored": 216,
+  "signed_releases_le_0_if_registry_provenance_counted": 119,
+  "attested_overall_score_lt_5": 41,
+  "attested_with_metadata_repo": 144,
+  "attestation_repo_ne_metadata_repo": 5,
+  "attested_without_metadata_repo": 1,
+  "unique_repos": {
+    "dependency_repos_with_scorecard": 179,
+    "attested_repos": 92,
+    "attested_repos_with_scorecard": 74,
+    "attested_repos_signed_releases_le_0": 59,
+    "repos_signed_releases_le_0": 163,
+    "repos_signed_releases_le_0_if_registry_provenance_counted": 109
+  },
+  "signed_releases_buckets_all_scored": {
+    "inconclusive(-1)": 200,
+    "8-10": 27,
+    "1-7": 5,
+    "0": 16
+  },
+  "signed_releases_buckets_attested": {
+    "inconclusive(-1)": 85,
+    "8-10": 24,
+    "no_scorecard": 19,
+    "1-7": 5,
+    "0": 12
+  },
+  "by_ecosystem": {
+    "npm": {
+      "dependency_nodes": 205,
+      "with_verified_attestation": 81,
+      "attested_but_signed_releases_le_0": 63
+    },
+    "pypi": {
+      "dependency_nodes": 106,
+      "with_verified_attestation": 64,
+      "attested_but_signed_releases_le_0": 34
+    }
+  },
+  "sample": "top",
+  "roots_counted_as_nodes": true,
+  "roots": 200,
+  "roots_without_depsdev_graph": [
+    "npm:balanced-match@5.0.1",
+    "npm:glob@15.0.5",
+    "npm:js-tokens@10.0.3",
+    "npm:whatwg-url@17.3.2",
+    "npm:es-module-lexer@3.0.6",
+    "pypi:boto3@1.45.0",
+    "pypi:botocore@1.45.0",
+    "pypi:s3transfer@0.19.4",
+    "pypi:uvicorn@0.57.0",
+    "pypi:platformdirs@4.15.0",
+    "pypi:filelock@4.6.0",
+    "pypi:fastapi@0.168.1",
+    "pypi:openai@3.69.1",
+    "pypi:grpcio-status@1.86.1",
+    "pypi:grpcio@1.86.1"
+  ],
+  "unique_scorecard_repos_queried": 213,
+  "scorecard_404_or_non_github": 34,
+  "intervals": {
+    "attested_share_of_versions": {
+      "count": 145,
+      "of": 311,
+      "share": 0.466,
+      "ci95": [
+        0.375,
+        0.548
+      ]
+    },
+    "attested_scored_not_credited": {
+      "count": 97,
+      "of": 126,
+      "share": 0.77,
+      "ci95": [
+        0.63,
+        0.887
+      ]
+    },
+    "attested_repos_not_credited": {
+      "count": 59,
+      "of": 74,
+      "share": 0.797,
+      "ci95": [
+        0.732,
+        0.827
+      ]
+    },
+    "roots_with_a_not_credited_attested_version": {
+      "count": 82,
+      "of": 200,
+      "share": 0.41,
+      "ci95": [
+        0.34,
+        0.475
+      ]
+    }
+  },
+  "blind_spot_reasons": {
+    "no releases found": 85,
+    "Project has not signed or included provenance with any releases.": 12
+  },
+  "not_credited_repos_by_roots_inheriting": [
+    [
+      "github.com/evanw/esbuild",
+      28
+    ],
+    [
+      "github.com/babel/babel",
+      16
+    ],
+    [
+      "github.com/python/typing_extensions",
+      12
+    ],
+    [
+      "github.com/python-attrs/attrs",
+      6
+    ],
+    [
+      "github.com/TooTallNate/proxy-agents",
+      4
+    ],
+    [
+      "github.com/agronholm/anyio",
+      4
+    ],
+    [
+      "github.com/sethmlarson/truststore",
+      4
+    ],
+    [
+      "github.com/mathiasbynens/emoji-regex",
+      3
+    ],
+    [
+      "github.com/nodejs/undici",
+      3
+    ],
+    [
+      "github.com/pypa/packaging",
+      3
+    ],
+    [
+      "github.com/pytest-dev/pluggy",
+      3
+    ],
+    [
+      "github.com/python-jsonschema/referencing",
+      3
+    ],
+    [
+      "github.com/python/tzdata",
+      3
+    ],
+    [
+      "github.com/ai/nanoid",
+      2
+    ],
+    [
+      "github.com/pyca/cryptography",
+      2
+    ]
+  ],
+  "repo_side_lookup_of_not_credited_repos": {
+    "repos": 59,
+    "found_verified_attestation": 54,
+    "list_capped_at_1500_versions": 28,
+    "missed": [
+      "github.com/googleapis/google-cloud-python (versions listed: 1500)",
+      "github.com/openai/openai-python (versions listed: 1500)",
+      "github.com/pandas-dev/pandas (versions listed: 1500)",
+      "github.com/pydantic/pydantic (versions listed: 1500)",
+      "github.com/python-pillow/Pillow (versions listed: 1500)"
+    ]
+  }
+}

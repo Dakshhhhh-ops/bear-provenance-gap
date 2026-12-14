@@ -1,0 +1,245 @@
+purl,status,has_verified_attestation,attestation_types,attestation_repo,metadata_repo,repo_mismatch,scorecard_repo,signed_releases,signed_releases_reason
+pkg:npm/%40gar/promise-retry@1.0.3,ok,False,,,github.com/wraithgar/node-promise-retry,False,,,
+pkg:npm/%40isaacs/nonrecursive-glob-match@1.1.0,ok,False,,,,False,,,
+pkg:npm/%40mswjs/interceptors@0.45.12,ok,True,https://slsa.dev/provenance/v1,github.com/mswjs/interceptors,github.com/mswjs/interceptors,False,github.com/mswjs/interceptors,-1,no releases found
+pkg:npm/%40noble/hashes@2.4.0,ok,True,https://slsa.dev/provenance/v1,github.com/paulmillr/noble-hashes,github.com/paulmillr/noble-hashes,False,,,
+pkg:npm/%40npmcli/agent@5.0.1,ok,True,https://slsa.dev/provenance/v1,github.com/npm/agent,github.com/npm/agent,False,,,
+pkg:npm/%40npmcli/fs@6.0.0,ok,True,https://slsa.dev/provenance/v1,github.com/npm/fs,github.com/npm/fs,False,github.com/npm/fs,-1,no releases found
+pkg:npm/%40npmcli/redact@5.0.0,ok,True,https://slsa.dev/provenance/v1,github.com/npm/redact,github.com/npm/redact,False,,,
+pkg:npm/%40oclif/color@1.0.13,ok,False,,,github.com/oclif/color,False,github.com/oclif/color,-1,no releases found
+pkg:npm/%40oclif/core@5.1.15,ok,True,https://slsa.dev/provenance/v1,github.com/oclif/core,github.com/oclif/core,False,github.com/oclif/core,-1,no releases found
+pkg:npm/%40oclif/plugin-help@7.0.10,ok,True,https://slsa.dev/provenance/v1,github.com/oclif/plugin-help,github.com/oclif/plugin-help,False,github.com/oclif/plugin-help,-1,no releases found
+pkg:npm/%40open-draft/until@3.0.1,ok,False,,,github.com/open-draft/until,False,github.com/open-draft/until,-1,no releases found
+pkg:npm/%40peculiar/asn1-asym-key@3.0.0,ok,True,https://slsa.dev/provenance/v1,github.com/peculiarventures/asn1-schema,github.com/peculiarventures/asn1-schema,False,github.com/PeculiarVentures/asn1-schema,-1,no releases found
+pkg:npm/%40peculiar/asn1-cms@3.0.0,ok,True,https://slsa.dev/provenance/v1,github.com/peculiarventures/asn1-schema,github.com/peculiarventures/asn1-schema,False,github.com/PeculiarVentures/asn1-schema,-1,no releases found
+pkg:npm/%40peculiar/asn1-csr@3.0.0,ok,True,https://slsa.dev/provenance/v1,github.com/peculiarventures/asn1-schema,github.com/peculiarventures/asn1-schema,False,github.com/PeculiarVentures/asn1-schema,-1,no releases found
+pkg:npm/%40peculiar/asn1-ecc@3.0.0,ok,True,https://slsa.dev/provenance/v1,github.com/peculiarventures/asn1-schema,github.com/peculiarventures/asn1-schema,False,github.com/PeculiarVentures/asn1-schema,-1,no releases found
+pkg:npm/%40peculiar/asn1-pfx@3.0.0,ok,True,https://slsa.dev/provenance/v1,github.com/peculiarventures/asn1-schema,github.com/peculiarventures/asn1-schema,False,github.com/PeculiarVentures/asn1-schema,-1,no releases found
+pkg:npm/%40peculiar/asn1-pkcs8@3.0.0,ok,True,https://slsa.dev/provenance/v1,github.com/peculiarventures/asn1-schema,github.com/peculiarventures/asn1-schema,False,github.com/PeculiarVentures/asn1-schema,-1,no releases found
+pkg:npm/%40peculiar/asn1-pkcs9@3.0.0,ok,True,https://slsa.dev/provenance/v1,github.com/peculiarventures/asn1-schema,github.com/peculiarventures/asn1-schema,False,github.com/PeculiarVentures/asn1-schema,-1,no releases found
+pkg:npm/%40peculiar/asn1-rsa@3.0.0,ok,True,https://slsa.dev/provenance/v1,github.com/peculiarventures/asn1-schema,github.com/peculiarventures/asn1-schema,False,github.com/PeculiarVentures/asn1-schema,-1,no releases found
+pkg:npm/%40peculiar/asn1-schema@3.0.0,ok,True,https://slsa.dev/provenance/v1,github.com/peculiarventures/asn1-schema,github.com/peculiarventures/asn1-schema,False,github.com/PeculiarVentures/asn1-schema,-1,no releases found
+pkg:npm/%40peculiar/asn1-x509@3.0.0,ok,True,https://slsa.dev/provenance/v1,github.com/peculiarventures/asn1-schema,github.com/peculiarventures/asn1-schema,False,github.com/PeculiarVentures/asn1-schema,-1,no releases found
+pkg:npm/%40peculiar/asn1-x509-attr@3.0.0,ok,True,https://slsa.dev/provenance/v1,github.com/peculiarventures/asn1-schema,github.com/peculiarventures/asn1-schema,False,github.com/PeculiarVentures/asn1-schema,-1,no releases found
+pkg:npm/%40peculiar/asn1-x509-post-quantum@3.0.0,ok,True,https://slsa.dev/provenance/v1,github.com/peculiarventures/asn1-schema,github.com/peculiarventures/asn1-schema,False,github.com/PeculiarVentures/asn1-schema,-1,no releases found
+pkg:npm/%40peculiar/json-schema@3.0.0,ok,True,https://slsa.dev/provenance/v1,github.com/peculiarventures/json-schema,github.com/peculiarventures/json-schema,False,github.com/PeculiarVentures/json-schema,-1,no releases found
+pkg:npm/%40peculiar/utils@4.1.1,ok,True,https://slsa.dev/provenance/v1,github.com/peculiarventures/pvtsutils,github.com/peculiarventures/pvtsutils,False,github.com/PeculiarVentures/pvtsutils,-1,no releases found
+pkg:npm/%40peculiar/webcrypto@2.0.0,ok,True,https://slsa.dev/provenance/v1,github.com/peculiarventures/webcrypto,github.com/peculiarventures/webcrypto,False,github.com/PeculiarVentures/webcrypto,-1,no releases found
+pkg:npm/%40peculiar/x509@3.1.0,ok,True,https://slsa.dev/provenance/v1,github.com/peculiarventures/x509,github.com/peculiarventures/x509,False,github.com/PeculiarVentures/x509,-1,no releases found
+pkg:npm/%40sigstore/bundle@5.0.1,ok,True,https://slsa.dev/provenance/v1,github.com/sigstore/sigstore-js,github.com/sigstore/sigstore-js,False,github.com/sigstore/sigstore-js,-1,no releases found
+pkg:npm/%40sigstore/bundle,unsupported,,,,,,,,
+pkg:npm/%40sigstore/cli@0.11.2,ok,True,https://slsa.dev/provenance/v1,github.com/sigstore/sigstore-js,github.com/sigstore/sigstore-js,False,github.com/sigstore/sigstore-js,-1,no releases found
+pkg:npm/%40sigstore/cli,unsupported,,,,,,,,
+pkg:npm/%40sigstore/conformance@0.9.1,not_in_depsdev,,,,,,,,
+pkg:npm/%40sigstore/conformance,unsupported,,,,,,,,
+pkg:npm/%40sigstore/core@4.0.2,ok,True,https://slsa.dev/provenance/v1,github.com/sigstore/sigstore-js,github.com/sigstore/sigstore-js,False,github.com/sigstore/sigstore-js,-1,no releases found
+pkg:npm/%40sigstore/core,unsupported,,,,,,,,
+pkg:npm/%40sigstore/jest@0.0.0,not_in_depsdev,,,,,,,,
+pkg:npm/%40sigstore/jest,unsupported,,,,,,,,
+pkg:npm/%40sigstore/mock@0.13.3,ok,True,https://slsa.dev/provenance/v1,github.com/sigstore/sigstore-js,github.com/sigstore/sigstore-js,False,github.com/sigstore/sigstore-js,-1,no releases found
+pkg:npm/%40sigstore/mock,unsupported,,,,,,,,
+pkg:npm/%40sigstore/mock-server@0.4.1,not_in_depsdev,,,,,,,,
+pkg:npm/%40sigstore/mock-server,unsupported,,,,,,,,
+pkg:npm/%40sigstore/oci@0.8.1,ok,True,https://slsa.dev/provenance/v1,github.com/sigstore/sigstore-js,github.com/sigstore/sigstore-js,False,github.com/sigstore/sigstore-js,-1,no releases found
+pkg:npm/%40sigstore/oci,unsupported,,,,,,,,
+pkg:npm/%40sigstore/protobuf-specs@0.5.2,ok,True,https://slsa.dev/provenance/v1,github.com/sigstore/protobuf-specs,github.com/sigstore/protobuf-specs,False,github.com/sigstore/protobuf-specs,-1,no releases found
+pkg:npm/%40sigstore/rekor-types@5.0.0,ok,True,https://slsa.dev/provenance/v1,github.com/sigstore/sigstore-js,github.com/sigstore/sigstore-js,False,github.com/sigstore/sigstore-js,-1,no releases found
+pkg:npm/%40sigstore/rekor-types,unsupported,,,,,,,,
+pkg:npm/%40sigstore/sign@5.1.2,ok,True,https://slsa.dev/provenance/v1,github.com/sigstore/sigstore-js,github.com/sigstore/sigstore-js,False,github.com/sigstore/sigstore-js,-1,no releases found
+pkg:npm/%40sigstore/sign,unsupported,,,,,,,,
+pkg:npm/%40sigstore/tuf@5.0.2,ok,True,https://slsa.dev/provenance/v1,github.com/sigstore/sigstore-js,github.com/sigstore/sigstore-js,False,github.com/sigstore/sigstore-js,-1,no releases found
+pkg:npm/%40sigstore/tuf,unsupported,,,,,,,,
+pkg:npm/%40sigstore/verify@4.1.5,ok,True,https://slsa.dev/provenance/v1,github.com/sigstore/sigstore-js,github.com/sigstore/sigstore-js,False,github.com/sigstore/sigstore-js,-1,no releases found
+pkg:npm/%40sigstore/verify,unsupported,,,,,,,,
+pkg:npm/%40swc/core-darwin-arm64@1.16.22,ok,True,https://slsa.dev/provenance/v1,github.com/swc-project/swc,github.com/swc-project/swc,False,github.com/swc-project/swc,0,Project has not signed or included provenance with any releases.
+pkg:npm/%40swc/core-darwin-x64@1.16.22,ok,True,https://slsa.dev/provenance/v1,github.com/swc-project/swc,github.com/swc-project/swc,False,github.com/swc-project/swc,0,Project has not signed or included provenance with any releases.
+pkg:npm/%40swc/core-linux-arm-gnueabihf@1.16.22,ok,True,https://slsa.dev/provenance/v1,github.com/swc-project/swc,github.com/swc-project/swc,False,github.com/swc-project/swc,0,Project has not signed or included provenance with any releases.
+pkg:npm/%40swc/core-linux-arm64-gnu@1.16.22,ok,True,https://slsa.dev/provenance/v1,github.com/swc-project/swc,github.com/swc-project/swc,False,github.com/swc-project/swc,0,Project has not signed or included provenance with any releases.
+pkg:npm/%40swc/core-linux-arm64-musl@1.16.22,ok,True,https://slsa.dev/provenance/v1,github.com/swc-project/swc,github.com/swc-project/swc,False,github.com/swc-project/swc,0,Project has not signed or included provenance with any releases.
+pkg:npm/%40swc/core-linux-x64-gnu@1.16.22,ok,True,https://slsa.dev/provenance/v1,github.com/swc-project/swc,github.com/swc-project/swc,False,github.com/swc-project/swc,0,Project has not signed or included provenance with any releases.
+pkg:npm/%40swc/core-linux-x64-musl@1.16.22,ok,True,https://slsa.dev/provenance/v1,github.com/swc-project/swc,github.com/swc-project/swc,False,github.com/swc-project/swc,0,Project has not signed or included provenance with any releases.
+pkg:npm/%40swc/core-win32-arm64-msvc@1.16.22,ok,True,https://slsa.dev/provenance/v1,github.com/swc-project/swc,github.com/swc-project/swc,False,github.com/swc-project/swc,0,Project has not signed or included provenance with any releases.
+pkg:npm/%40swc/core-win32-ia32-msvc@1.16.22,ok,True,https://slsa.dev/provenance/v1,github.com/swc-project/swc,github.com/swc-project/swc,False,github.com/swc-project/swc,0,Project has not signed or included provenance with any releases.
+pkg:npm/%40swc/core-win32-x64-msvc@1.16.22,ok,True,https://slsa.dev/provenance/v1,github.com/swc-project/swc,github.com/swc-project/swc,False,github.com/swc-project/swc,0,Project has not signed or included provenance with any releases.
+pkg:npm/%40tufjs/canonical-json@2.0.0,ok,True,https://slsa.dev/provenance/v1,github.com/theupdateframework/tuf-js,github.com/theupdateframework/tuf-js,False,github.com/theupdateframework/tuf-js,-1,no releases found
+pkg:npm/%40tufjs/models@5.0.3,ok,True,https://slsa.dev/provenance/v1,github.com/theupdateframework/tuf-js,github.com/theupdateframework/tuf-js,False,github.com/theupdateframework/tuf-js,-1,no releases found
+pkg:npm/%40tufjs/repo-mock@5.0.3,ok,True,https://slsa.dev/provenance/v1,github.com/theupdateframework/tuf-js,github.com/theupdateframework/tuf-js,False,github.com/theupdateframework/tuf-js,-1,no releases found
+pkg:npm/%40types/debug@4.1.13,ok,False,,,github.com/definitelytyped/definitelytyped,False,,,
+pkg:npm/%40types/ms@2.1.0,ok,False,,,github.com/definitelytyped/definitelytyped,False,,,
+pkg:npm/%40types/sigstore-jest-extended@0.0.0,not_in_depsdev,,,,,,,,
+pkg:npm/%40types/sigstore-jest-extended,unsupported,,,,,,,,
+pkg:npm/accepts@2.0.0,ok,False,,,github.com/jshttp/accepts,False,github.com/jshttp/accepts,-1,no releases found
+pkg:npm/agent-base@9.0.0,ok,True,https://slsa.dev/provenance/v1,github.com/tootallnate/proxy-agents,github.com/tootallnate/proxy-agents,False,github.com/TooTallNate/proxy-agents,-1,no releases found
+pkg:npm/ansi-escapes@4.3.2,ok,False,,,github.com/sindresorhus/ansi-escapes,False,github.com/sindresorhus/ansi-escapes,-1,no releases found
+pkg:npm/ansi-regex@5.0.1,ok,False,,,github.com/chalk/ansi-regex,False,github.com/chalk/ansi-regex,-1,no releases found
+pkg:npm/ansi-styles@4.3.0,ok,False,,,github.com/chalk/ansi-styles,False,github.com/chalk/ansi-styles,-1,no releases found
+pkg:npm/ansis@3.17.0,ok,False,,,github.com/webdiscus/ansis,False,,,
+pkg:npm/asn1js@4.1.0,ok,True,https://slsa.dev/provenance/v1,github.com/peculiarventures/asn1.js,github.com/peculiarventures/asn1.js,False,,,
+pkg:npm/balanced-match@4.0.4,ok,False,,,github.com/juliangruber/balanced-match,False,github.com/juliangruber/balanced-match,-1,no releases found
+pkg:npm/bn.js@4.12.3,ok,False,,,github.com/indutny/bn.js,False,github.com/indutny/bn.js,-1,no releases found
+pkg:npm/body-parser@2.4.0,ok,True,https://slsa.dev/provenance/v1,github.com/expressjs/body-parser,github.com/expressjs/body-parser,False,github.com/expressjs/body-parser,-1,no releases found
+pkg:npm/brace-expansion@5.0.13,ok,False,,,github.com/juliangruber/brace-expansion,False,github.com/juliangruber/brace-expansion,-1,no releases found
+pkg:npm/brace-expansion@5.1.0,ok,False,,,github.com/juliangruber/brace-expansion,False,github.com/juliangruber/brace-expansion,-1,no releases found
+pkg:npm/brorand@1.1.0,ok,False,,,github.com/indutny/brorand,False,github.com/indutny/brorand,-1,no releases found
+pkg:npm/bundle-name@4.1.1,ok,False,,,github.com/sindresorhus/bundle-name,False,github.com/sindresorhus/bundle-name,-1,no releases found
+pkg:npm/bytes@3.1.2,ok,False,,,github.com/visionmedia/bytes.js,False,github.com/visionmedia/bytes.js,-1,no releases found
+pkg:npm/bytestreamjs@2.0.1,ok,False,,,github.com/peculiarventures/bytestream.js,False,,,
+pkg:npm/bytestreamjs@3.0.0,ok,True,https://slsa.dev/provenance/v1,github.com/peculiarventures/bytestream.js,github.com/peculiarventures/bytestream.js,False,github.com/PeculiarVentures/ByteStream.js,-1,no releases found
+pkg:npm/cacache@21.0.2,ok,True,https://slsa.dev/provenance/v1,github.com/npm/cacache,github.com/npm/cacache,False,github.com/npm/cacache,-1,no releases found
+pkg:npm/call-bind-apply-helpers@1.0.2,ok,False,,,github.com/ljharb/call-bind-apply-helpers,False,,,
+pkg:npm/call-bound@1.0.4,ok,False,,,github.com/ljharb/call-bound,False,,,
+pkg:npm/canonicalize@5.1.0,ok,True,https://slsa.dev/provenance/v1,github.com/erdtman/canonicalize,github.com/erdtman/canonicalize,False,github.com/erdtman/canonicalize,-1,no releases found
+pkg:npm/chalk@4.1.2,ok,False,,,github.com/chalk/chalk,False,github.com/chalk/chalk,-1,no releases found
+pkg:npm/clean-stack@3.0.1,ok,False,,,github.com/sindresorhus/clean-stack,False,github.com/sindresorhus/clean-stack,-1,no releases found
+pkg:npm/cli-spinners@2.9.2,ok,False,,,github.com/sindresorhus/cli-spinners,False,github.com/sindresorhus/cli-spinners,-1,no releases found
+pkg:npm/color-convert@2.0.1,ok,False,,,github.com/qix-/color-convert,False,github.com/qix-/color-convert,-1,no releases found
+pkg:npm/color-name@1.1.4,ok,False,,,github.com/colorjs/color-name,False,github.com/colorjs/color-name,-1,no releases found
+pkg:npm/content-disposition@2.0.1,ok,False,,,github.com/jshttp/content-disposition,False,github.com/jshttp/content-disposition,-1,no releases found
+pkg:npm/content-type@2.0.0,ok,False,,,github.com/jshttp/content-type,False,github.com/jshttp/content-type,-1,no releases found
+pkg:npm/content-type@2.1.0,ok,False,,,github.com/jshttp/content-type,False,github.com/jshttp/content-type,-1,no releases found
+pkg:npm/cookie@0.7.1,ok,False,,,github.com/jshttp/cookie,False,github.com/jshttp/cookie,-1,no releases found
+pkg:npm/cookie-signature@1.2.2,ok,False,,,github.com/visionmedia/node-cookie-signature,False,github.com/visionmedia/node-cookie-signature,-1,no releases found
+pkg:npm/debug@4.4.3,ok,False,,,github.com/debug-js/debug,False,github.com/debug-js/debug,-1,no releases found
+pkg:npm/default-browser@5.5.1,ok,False,,,github.com/sindresorhus/default-browser,False,github.com/sindresorhus/default-browser,-1,no releases found
+pkg:npm/default-browser-id@5.0.1,ok,False,,,github.com/sindresorhus/default-browser-id,False,github.com/sindresorhus/default-browser-id,-1,no releases found
+pkg:npm/define-lazy-prop@3.0.0,ok,False,,,github.com/sindresorhus/define-lazy-prop,False,github.com/sindresorhus/define-lazy-prop,-1,no releases found
+pkg:npm/depd@2.0.0,ok,False,,,github.com/dougwilson/nodejs-depd,False,github.com/dougwilson/nodejs-depd,-1,no releases found
+pkg:npm/dunder-proto@1.0.1,ok,False,,,github.com/es-shims/dunder-proto,False,,,
+pkg:npm/ee-first@1.1.1,ok,False,,,github.com/jonathanong/ee-first,False,github.com/jonathanong/ee-first,-1,no releases found
+pkg:npm/ejs@6.0.1,ok,False,,,github.com/mde/ejs,False,github.com/mde/ejs,0,Project has not signed or included provenance with any releases.
+pkg:npm/elliptic@6.6.1,ok,False,,,github.com/indutny/elliptic,False,github.com/indutny/elliptic,-1,no releases found
+pkg:npm/emoji-regex@8.0.0,ok,False,,,github.com/mathiasbynens/emoji-regex,False,github.com/mathiasbynens/emoji-regex,-1,no releases found
+pkg:npm/encodeurl@2.0.0,ok,False,,,github.com/pillarjs/encodeurl,False,github.com/pillarjs/encodeurl,-1,no releases found
+pkg:npm/es-define-property@1.0.1,ok,False,,,github.com/ljharb/es-define-property,False,,,
+pkg:npm/es-errors@1.3.0,ok,False,,,github.com/ljharb/es-errors,False,,,
+pkg:npm/es-object-atoms@1.1.1,ok,False,,,github.com/ljharb/es-object-atoms,False,,,
+pkg:npm/escape-html@1.0.3,ok,False,,,github.com/component/escape-html,False,github.com/component/escape-html,-1,no releases found
+pkg:npm/escape-string-regexp@4.0.0,ok,False,,,github.com/sindresorhus/escape-string-regexp,False,github.com/sindresorhus/escape-string-regexp,-1,no releases found
+pkg:npm/etag@1.8.1,ok,False,,,github.com/jshttp/etag,False,github.com/jshttp/etag,-1,no releases found
+pkg:npm/express@5.3.0,ok,False,,,github.com/expressjs/express,False,github.com/expressjs/express,-1,no releases found
+pkg:npm/fdir@6.5.0,ok,False,,,github.com/thecodrr/fdir,False,github.com/thecodrr/fdir,-1,no releases found
+pkg:npm/finalhandler@2.1.0,ok,False,,,github.com/pillarjs/finalhandler,False,github.com/pillarjs/finalhandler,-1,no releases found
+pkg:npm/forwarded@0.2.0,ok,False,,,github.com/jshttp/forwarded,False,github.com/jshttp/forwarded,-1,no releases found
+pkg:npm/fresh@2.0.0,ok,False,,,github.com/jshttp/fresh,False,,,
+pkg:npm/fs-minipass@3.0.3,ok,True,https://slsa.dev/provenance/v1,github.com/npm/fs-minipass,github.com/npm/fs-minipass,False,github.com/npm/fs-minipass,-1,no releases found
+pkg:npm/function-bind@1.1.2,ok,False,,,github.com/raynos/function-bind,False,,,
+pkg:npm/get-intrinsic@1.3.0,ok,False,,,github.com/ljharb/get-intrinsic,False,github.com/ljharb/get-intrinsic,-1,no releases found
+pkg:npm/get-package-type@0.1.0,ok,False,,,github.com/cfware/get-package-type,False,github.com/cfware/get-package-type,-1,no releases found
+pkg:npm/get-proto@1.0.1,ok,False,,,github.com/ljharb/get-proto,False,,,
+pkg:npm/glob@14.0.6,ok,True,https://slsa.dev/provenance/v1,github.com/isaacs/node-glob,github.com/isaacs/node-glob,False,github.com/isaacs/node-glob,-1,no releases found
+pkg:npm/gopd@1.2.0,ok,False,,,github.com/ljharb/gopd,False,github.com/ljharb/gopd,-1,no releases found
+pkg:npm/has-flag@4.0.0,ok,False,,,github.com/sindresorhus/has-flag,False,github.com/sindresorhus/has-flag,-1,no releases found
+pkg:npm/has-symbols@1.1.0,ok,False,,,github.com/inspect-js/has-symbols,False,github.com/inspect-js/has-symbols,-1,no releases found
+pkg:npm/hash.js@1.1.7,ok,False,,,github.com/indutny/hash.js,False,github.com/indutny/hash.js,-1,no releases found
+pkg:npm/hasown@2.0.4,ok,False,,,github.com/inspect-js/hasown,False,github.com/inspect-js/hasown,-1,no releases found
+pkg:npm/hmac-drbg@1.0.1,ok,False,,,github.com/indutny/hmac-drbg,False,github.com/indutny/hmac-drbg,-1,no releases found
+pkg:npm/http-cache-semantics@4.1.1,ok,False,,,github.com/kornelski/http-cache-semantics,False,github.com/kornelski/http-cache-semantics,-1,no releases found
+pkg:npm/http-errors@2.0.1,ok,False,,,github.com/jshttp/http-errors,False,github.com/jshttp/http-errors,-1,no releases found
+pkg:npm/http-proxy-agent@9.0.0,ok,True,https://slsa.dev/provenance/v1,github.com/tootallnate/proxy-agents,github.com/tootallnate/proxy-agents,False,github.com/TooTallNate/proxy-agents,-1,no releases found
+pkg:npm/https-proxy-agent@9.0.0,ok,True,https://slsa.dev/provenance/v1,github.com/tootallnate/proxy-agents,github.com/tootallnate/proxy-agents,False,github.com/TooTallNate/proxy-agents,-1,no releases found
+pkg:npm/iconv-lite@0.7.3,ok,False,,,github.com/pillarjs/iconv-lite,False,,,
+pkg:npm/indent-string@4.0.0,ok,False,,,github.com/sindresorhus/indent-string,False,github.com/sindresorhus/indent-string,-1,no releases found
+pkg:npm/inherits@2.0.4,ok,False,,,github.com/isaacs/inherits,False,github.com/isaacs/inherits,-1,no releases found
+pkg:npm/ip-address@10.7.5,ok,True,https://slsa.dev/provenance/v1,github.com/beaugunderson/ip-address,github.com/beaugunderson/ip-address,False,github.com/beaugunderson/ip-address,-1,no releases found
+pkg:npm/ipaddr.js@1.9.1,ok,False,,,github.com/whitequark/ipaddr.js,False,github.com/whitequark/ipaddr.js,-1,no releases found
+pkg:npm/is-docker@3.0.0,ok,False,,,github.com/sindresorhus/is-docker,False,github.com/sindresorhus/is-docker,-1,no releases found
+pkg:npm/is-fullwidth-code-point@3.0.0,ok,False,,,github.com/sindresorhus/is-fullwidth-code-point,False,github.com/sindresorhus/is-fullwidth-code-point,-1,no releases found
+pkg:npm/is-in-ssh@1.0.0,ok,False,,,github.com/sindresorhus/is-in-ssh,False,,,
+pkg:npm/is-inside-container@1.0.0,ok,False,,,github.com/sindresorhus/is-inside-container,False,github.com/sindresorhus/is-inside-container,-1,no releases found
+pkg:npm/is-node-process@1.2.0,ok,False,,,github.com/mswjs/is-node-process,False,,,
+pkg:npm/is-promise@4.0.0,ok,False,,,github.com/then/is-promise,False,github.com/then/is-promise,-1,no releases found
+pkg:npm/is-wsl@3.1.1,ok,False,,,github.com/sindresorhus/is-wsl,False,github.com/sindresorhus/is-wsl,-1,no releases found
+pkg:npm/jose@6.2.19,ok,True,https://slsa.dev/provenance/v1,github.com/panva/jose,github.com/panva/jose,False,github.com/panva/jose,10,5 out of the last 5 releases have a total of 5 signed artifacts and 5 immutable releases.
+pkg:npm/json-stringify-safe@5.0.1,ok,False,,,github.com/isaacs/json-stringify-safe,False,github.com/isaacs/json-stringify-safe,-1,no releases found
+pkg:npm/lilconfig@3.1.3,ok,False,,,github.com/antonk52/lilconfig,False,github.com/antonk52/lilconfig,-1,no releases found
+pkg:npm/lru-cache@11.5.1,ok,False,,,github.com/isaacs/node-lru-cache,False,github.com/isaacs/node-lru-cache,-1,no releases found
+pkg:npm/lru-cache@11.5.3,ok,False,,,github.com/isaacs/node-lru-cache,False,github.com/isaacs/node-lru-cache,-1,no releases found
+pkg:npm/make-fetch-happen@16.0.2,ok,True,https://slsa.dev/provenance/v1,github.com/npm/make-fetch-happen,github.com/npm/make-fetch-happen,False,github.com/npm/make-fetch-happen,-1,no releases found
+pkg:npm/math-intrinsics@1.1.0,ok,False,,,github.com/es-shims/math-intrinsics,False,,,
+pkg:npm/media-typer@1.1.0,ok,False,,,github.com/jshttp/media-typer,False,github.com/jshttp/media-typer,-1,no releases found
+pkg:npm/merge-descriptors@2.0.0,ok,False,,,github.com/sindresorhus/merge-descriptors,False,github.com/sindresorhus/merge-descriptors,-1,no releases found
+pkg:npm/mime-db@1.54.0,ok,False,,,github.com/jshttp/mime-db,False,github.com/jshttp/mime-db,-1,no releases found
+pkg:npm/mime-types@3.0.1,ok,False,,,github.com/jshttp/mime-types,False,github.com/jshttp/mime-types,-1,no releases found
+pkg:npm/mime-types@3.0.2,ok,False,,,github.com/jshttp/mime-types,False,github.com/jshttp/mime-types,-1,no releases found
+pkg:npm/minimalistic-assert@1.0.1,ok,False,,,github.com/calvinmetcalf/minimalistic-assert,False,github.com/calvinmetcalf/minimalistic-assert,-1,no releases found
+pkg:npm/minimalistic-crypto-utils@1.0.1,ok,False,,,github.com/indutny/minimalistic-crypto-utils,False,github.com/indutny/minimalistic-crypto-utils,-1,no releases found
+pkg:npm/minimatch@11.0.9,ok,True,https://slsa.dev/provenance/v1,github.com/isaacs/minimatch,github.com/isaacs/minimatch,False,github.com/isaacs/minimatch,-1,no releases found
+pkg:npm/minipass@3.3.6,ok,False,,,github.com/isaacs/minipass,False,github.com/isaacs/minipass,-1,no releases found
+pkg:npm/minipass@7.1.3,ok,False,,,github.com/isaacs/minipass,False,github.com/isaacs/minipass,-1,no releases found
+pkg:npm/minipass-collect@2.0.1,ok,False,,,github.com/isaacs/minipass-collect,False,github.com/isaacs/minipass-collect,-1,no releases found
+pkg:npm/minipass-fetch@6.0.0,ok,True,https://slsa.dev/provenance/v1,github.com/npm/minipass-fetch,github.com/npm/minipass-fetch,False,github.com/npm/minipass-fetch,-1,no releases found
+pkg:npm/minipass-flush@1.0.7,ok,False,,,github.com/isaacs/minipass-flush,False,github.com/isaacs/minipass-flush,-1,no releases found
+pkg:npm/minipass-pipeline@1.2.4,ok,False,,,,False,,,
+pkg:npm/minipass-sized@2.0.0,ok,False,,,github.com/isaacs/minipass-sized,False,github.com/isaacs/minipass-sized,-1,no releases found
+pkg:npm/minizlib@3.1.0,ok,False,,,github.com/isaacs/minizlib,False,github.com/isaacs/minizlib,-1,no releases found
+pkg:npm/ms@2.1.3,ok,False,,,github.com/vercel/ms,False,github.com/vercel/ms,-1,no releases found
+pkg:npm/negotiator@1.0.0,ok,False,,,github.com/jshttp/negotiator,False,github.com/jshttp/negotiator,-1,no releases found
+pkg:npm/nock@13.5.5,ok,False,,,github.com/nock/nock,False,github.com/nock/nock,-1,no releases found
+pkg:npm/nock@15.0.6,ok,True,https://slsa.dev/provenance/v1,github.com/nock/nock,github.com/nock/nock,False,github.com/nock/nock,-1,no releases found
+pkg:npm/oauth4webapi@3.8.9,ok,True,https://slsa.dev/provenance/v1,github.com/panva/oauth4webapi,github.com/panva/oauth4webapi,False,,,
+pkg:npm/object-inspect@1.13.4,ok,False,,,github.com/inspect-js/object-inspect,False,github.com/inspect-js/object-inspect,-1,no releases found
+pkg:npm/on-finished@2.4.1,ok,False,,,github.com/jshttp/on-finished,False,github.com/jshttp/on-finished,-1,no releases found
+pkg:npm/once@1.4.0,ok,False,,,github.com/isaacs/once,False,github.com/isaacs/once,-1,no releases found
+pkg:npm/open@11.0.4,ok,False,,,github.com/sindresorhus/open,False,github.com/sindresorhus/open,-1,no releases found
+pkg:npm/openid-client@6.9.1,ok,True,https://slsa.dev/provenance/v1,github.com/panva/openid-client,github.com/panva/openid-client,False,,,
+pkg:npm/outvariant@1.4.3,ok,False,,,github.com/open-draft/outvariant,False,github.com/open-draft/outvariant,-1,no releases found
+pkg:npm/p-map@7.1.1,ok,False,,,github.com/sindresorhus/p-map,False,github.com/sindresorhus/p-map,-1,no releases found
+pkg:npm/parseurl@1.3.3,ok,False,,,github.com/pillarjs/parseurl,False,github.com/pillarjs/parseurl,-1,no releases found
+pkg:npm/path-scurry@3.0.0,ok,False,,,github.com/isaacs/path-scurry,False,github.com/isaacs/path-scurry,-1,no releases found
+pkg:npm/path-to-regexp@8.4.2,ok,False,,,github.com/pillarjs/path-to-regexp,False,github.com/pillarjs/path-to-regexp,-1,no releases found
+pkg:npm/picomatch@4.0.4,ok,False,,,github.com/micromatch/picomatch,False,github.com/micromatch/picomatch,-1,no releases found
+pkg:npm/pkijs@4.0.1,ok,True,https://slsa.dev/provenance/v1,github.com/peculiarventures/pki.js,github.com/peculiarventures/pki.js,False,github.com/PeculiarVentures/PKI.js,-1,no releases found
+pkg:npm/powershell-utils@0.1.0,ok,False,,,github.com/sindresorhus/powershell-utils,False,,,
+pkg:npm/powershell-utils@0.2.1,ok,False,,,github.com/sindresorhus/powershell-utils,False,,,
+pkg:npm/proc-log@7.0.0,ok,True,https://slsa.dev/provenance/v1,github.com/npm/proc-log,github.com/npm/proc-log,False,github.com/npm/proc-log,-1,no releases found
+pkg:npm/propagate@2.0.1,ok,False,,,github.com/nock/propagate,False,github.com/nock/propagate,-1,no releases found
+pkg:npm/proxy-addr@2.0.8,ok,True,https://slsa.dev/provenance/v1,github.com/jshttp/proxy-addr,github.com/jshttp/proxy-addr,False,github.com/jshttp/proxy-addr,-1,no releases found
+pkg:npm/pvutils@1.1.5,ok,False,,,github.com/peculiarventures/pvutils,False,,,
+pkg:npm/qs@6.17.0,ok,False,,,github.com/ljharb/qs,False,github.com/ljharb/qs,-1,no releases found
+pkg:npm/range-parser@1.2.1,ok,False,,,github.com/jshttp/range-parser,False,github.com/jshttp/range-parser,-1,no releases found
+pkg:npm/raw-body@3.0.2,ok,False,,,github.com/stream-utils/raw-body,False,,,
+pkg:npm/reflect-metadata@0.2.2,ok,False,,,github.com/rbuckton/reflect-metadata,False,github.com/rbuckton/reflect-metadata,-1,no releases found
+pkg:npm/rettime@0.11.12,ok,True,https://slsa.dev/provenance/v1,github.com/kettanaito/rettime,github.com/kettanaito/rettime,False,,,
+pkg:npm/router@2.2.0,ok,False,,,github.com/pillarjs/router,False,,,
+pkg:npm/run-applescript@7.1.0,ok,False,,,github.com/sindresorhus/run-applescript,False,github.com/sindresorhus/run-applescript,-1,no releases found
+pkg:npm/safer-buffer@2.1.2,ok,False,,,github.com/chalker/safer-buffer,False,,,
+pkg:npm/semver@7.8.5,ok,True,https://slsa.dev/provenance/v1,github.com/npm/node-semver,github.com/npm/node-semver,False,github.com/npm/node-semver,-1,no releases found
+pkg:npm/send@1.2.0,ok,False,,,github.com/pillarjs/send,False,github.com/pillarjs/send,-1,no releases found
+pkg:npm/serve-static@2.2.0,ok,False,,,github.com/expressjs/serve-static,False,github.com/expressjs/serve-static,-1,no releases found
+pkg:npm/setprototypeof@1.2.0,ok,False,,,github.com/wesleytodd/setprototypeof,False,github.com/wesleytodd/setprototypeof,-1,no releases found
+pkg:npm/side-channel@1.1.1,ok,False,,,github.com/ljharb/side-channel,False,github.com/ljharb/side-channel,-1,no releases found
+pkg:npm/side-channel-list@1.0.1,ok,False,,,github.com/ljharb/side-channel-list,False,,,
+pkg:npm/side-channel-map@1.0.1,ok,False,,,github.com/ljharb/side-channel-map,False,,,
+pkg:npm/side-channel-weakmap@1.0.2,ok,False,,,github.com/ljharb/side-channel-weakmap,False,,,
+pkg:npm/sigstore@5.0.2,ok,True,https://slsa.dev/provenance/v1,github.com/sigstore/sigstore-js,github.com/sigstore/sigstore-js,False,github.com/sigstore/sigstore-js,-1,no releases found
+pkg:npm/sigstore,unsupported,,,,,,,,
+pkg:npm/sigstore-monorepo@0.0.0,not_in_depsdev,,,,,,,,
+pkg:npm/smart-buffer@4.2.0,ok,False,,,github.com/joshglazebrook/smart-buffer,False,,,
+pkg:npm/socks@2.8.9,ok,False,,,github.com/joshglazebrook/socks,False,,,
+pkg:npm/socks-proxy-agent@10.0.0,ok,True,https://slsa.dev/provenance/v1,github.com/tootallnate/proxy-agents,github.com/tootallnate/proxy-agents,False,github.com/TooTallNate/proxy-agents,-1,no releases found
+pkg:npm/ssri@14.0.0,ok,True,https://slsa.dev/provenance/v1,github.com/npm/ssri,github.com/npm/ssri,False,github.com/npm/ssri,-1,no releases found
+pkg:npm/statuses@2.0.2,ok,False,,,github.com/jshttp/statuses,False,github.com/jshttp/statuses,-1,no releases found
+pkg:npm/string-width@4.2.3,ok,False,,,github.com/sindresorhus/string-width,False,github.com/sindresorhus/string-width,-1,no releases found
+pkg:npm/strip-ansi@6.0.1,ok,False,,,github.com/chalk/strip-ansi,False,github.com/chalk/strip-ansi,-1,no releases found
+pkg:npm/supports-color@7.2.0,ok,False,,,github.com/chalk/supports-color,False,github.com/chalk/supports-color,-1,no releases found
+pkg:npm/supports-color@8.1.1,ok,False,,,github.com/chalk/supports-color,False,github.com/chalk/supports-color,-1,no releases found
+pkg:npm/supports-color@8.1.1,ok,False,,,github.com/chalk/supports-color,False,github.com/chalk/supports-color,-1,no releases found
+pkg:npm/tinyglobby@0.2.17,ok,True,https://slsa.dev/provenance/v1,github.com/superchupudev/tinyglobby,github.com/superchupudev/tinyglobby,False,,,
+pkg:npm/toidentifier@1.0.1,ok,False,,,github.com/component/toidentifier,False,github.com/component/toidentifier,-1,no releases found
+pkg:npm/tslib@1.14.1,ok,False,,,github.com/microsoft/tslib,False,github.com/microsoft/tslib,-1,no releases found
+pkg:npm/tslib@2.9.1,ok,False,,,github.com/microsoft/tslib,False,github.com/microsoft/tslib,-1,no releases found
+pkg:npm/tsyringe@4.10.0,ok,False,,,github.com/microsoft/tsyringe,False,github.com/microsoft/tsyringe,-1,no releases found
+pkg:npm/tuf-js@6.0.3,ok,True,https://slsa.dev/provenance/v1,github.com/theupdateframework/tuf-js,github.com/theupdateframework/tuf-js,False,github.com/theupdateframework/tuf-js,-1,no releases found
+pkg:npm/type-fest@0.21.3,ok,False,,,github.com/sindresorhus/type-fest,False,github.com/sindresorhus/type-fest,-1,no releases found
+pkg:npm/type-is@2.1.0,ok,False,,,github.com/jshttp/type-is,False,github.com/jshttp/type-is,-1,no releases found
+pkg:npm/unpipe@1.0.0,ok,False,,,github.com/stream-utils/unpipe,False,github.com/stream-utils/unpipe,-1,no releases found
+pkg:npm/vary@1.1.2,ok,False,,,github.com/jshttp/vary,False,github.com/jshttp/vary,-1,no releases found
+pkg:npm/webcrypto-core@2.0.0,ok,True,https://slsa.dev/provenance/v1,github.com/peculiarventures/webcrypto-core,github.com/peculiarventures/webcrypto-core,False,github.com/PeculiarVentures/webcrypto-core,-1,no releases found
+pkg:npm/widest-line@3.1.0,ok,False,,,github.com/sindresorhus/widest-line,False,github.com/sindresorhus/widest-line,-1,no releases found
+pkg:npm/wordwrap@1.0.0,ok,False,,,github.com/substack/node-wordwrap,False,github.com/substack/node-wordwrap,-1,no releases found
+pkg:npm/wrap-ansi@7.0.0,ok,False,,,github.com/chalk/wrap-ansi,False,github.com/chalk/wrap-ansi,-1,no releases found
+pkg:npm/wrappy@1.0.2,ok,False,,,github.com/npm/wrappy,False,github.com/npm/wrappy,-1,no releases found
+pkg:npm/wsl-utils@0.4.0,ok,False,,,github.com/sindresorhus/wsl-utils,False,,,
+pkg:npm/wsl-utils@1.0.1,ok,False,,,github.com/sindresorhus/wsl-utils,False,,,
+pkg:npm/yallist@4.0.0,ok,False,,,github.com/isaacs/yallist,False,github.com/isaacs/yallist,-1,no releases found
+,unsupported,,,,,,,,

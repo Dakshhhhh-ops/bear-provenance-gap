@@ -1,0 +1,41 @@
+{
+  "sample": "pilot",
+  "intervals": {
+    "attested_share_of_versions": {
+      "count": 190,
+      "of": 648,
+      "share": 0.293,
+      "ci95": [
+        0.202,
+        0.461
+      ]
+    },
+    "attested_scored_not_credited": {
+      "count": 88,
+      "of": 99,
+      "share": 0.889,
+      "ci95": [
+        0.75,
+        0.964
+      ]
+    },
+    "attested_repos_not_credited": {
+      "count": 47,
+      "of": 58,
+      "share": 0.81,
+      "ci95": [
+        0.686,
+        0.932
+      ]
+    },
+    "roots_with_a_not_credited_attested_version": {
+      "count": 16,
+      "of": 21,
+      "share": 0.762,
+      "ci95": [
+        0.571,
+        0.905
+      ]
+    }
+  }
+}

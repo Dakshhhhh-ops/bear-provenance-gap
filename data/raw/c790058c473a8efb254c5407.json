@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/systems/npm/packages/shebang-regex/versions/4.0.0:dependencies", "status": 200, "fetched": "2026-12-14T23:23:40Z", "body": {"nodes": [{"versionKey": {"system": "NPM", "name": "shebang-regex", "version": "4.0.0"}, "bundled": false, "relation": "SELF", "errors": []}], "edges": [], "error": ""}}

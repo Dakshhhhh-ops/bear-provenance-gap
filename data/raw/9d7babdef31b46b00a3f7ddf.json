@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/systems/npm/packages/ws/versions/8.23.2:dependencies", "status": 200, "fetched": "2026-12-14T23:23:37Z", "body": {"nodes": [{"versionKey": {"system": "NPM", "name": "ws", "version": "8.23.2"}, "bundled": false, "relation": "SELF", "errors": []}], "edges": [], "error": ""}}

@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/systems/pypi/packages/ruff/versions/0.17.7:dependencies", "status": 200, "fetched": "2026-12-14T23:23:49Z", "body": {"nodes": [{"versionKey": {"system": "PYPI", "name": "ruff", "version": "0.17.7"}, "bundled": false, "relation": "SELF", "errors": []}], "edges": [], "error": ""}}

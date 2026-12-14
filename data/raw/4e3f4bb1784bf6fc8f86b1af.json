@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/systems/pypi/packages/packaging/versions/26.4.0:dependencies", "status": 200, "fetched": "2026-12-14T23:23:43Z", "body": {"nodes": [{"versionKey": {"system": "PYPI", "name": "packaging", "version": "26.4.0"}, "bundled": false, "relation": "SELF", "errors": []}], "edges": [], "error": ""}}
