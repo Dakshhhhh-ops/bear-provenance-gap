@@ -162,11 +162,14 @@ misses (`googleapis/google-cloud-python`, `openai/openai-python`, `pandas-dev/pa
 `pydantic/pydantic`, `python-pillow/Pillow`) all hit the endpoint's 1,500-version limit,
 which 28 of the 59 responses reached; the list is filled with Go pseudo-versions first.
 
-**Wrong repo links, fixed by attestations.** For `hatchling` and `rpds-py`, deps.dev's
-`SOURCE_REPO` link is a GitHub Sponsors page (`github.com/sponsors/ofek`,
-`github.com/sponsors/julian`), so any pipeline that joins on it scores the wrong "repo".
-The attestations name `pypa/hatch` and `crate-py/rpds`. `numpy` and `scipy` show the
-separate-release-repo pattern again.
+**Wrong repo links, fixed by attestations.** For `hatchling` and `rpds-py`, the first
+deps.dev `SOURCE_REPO` link is a GitHub Sponsors page (`github.com/sponsors/ofek`,
+`github.com/sponsors/julian`); the attestations name `pypa/hatch` and `crate-py/rpds`.
+[ossf/wg-bear#101](https://github.com/ossf/wg-bear/issues/101) found the same pattern
+(`virtualenv`) and the `-release` repos, and suggests preferring the attested repo. My
+join still takes the metadata link, to stay comparable with the pilot, so these two
+versions are counted as "no Scorecard result" (the conservative direction). `numpy` and
+`scipy` show the separate-release-repo pattern again.
 
 ## enrich.py: add provenance to a Syft SBOM
 
